@@ -1143,6 +1143,21 @@
       font-size: 13px; color: var(--accent); font-weight: 600; line-height: 1.45;
       margin-top: -4px;
     }
+    .package-compact {
+      margin-top: 16px;
+      padding: 22px 22px;
+      gap: 10px;
+    }
+    .package-compact .pkg-line {
+      font-size: clamp(22px, 2.4vw, 28px);
+      margin: 0;
+    }
+    .package-compact p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    .package-compact .btn-row { margin-top: 4px; }
     .package .badge-row {
       display: flex; flex-wrap: wrap; gap: 8px;
     }
@@ -3844,10 +3859,10 @@
         <div class="hero-copy">
           <div class="hero-niche">X + LinkedIn · for founders</div>
           <h1 class="hero-hook">
-            <span class="hook-line">A brand that</span>
-            <span class="hook-accent-block">books you calls.</span>
+            <span class="hook-line">Positioning, posts &amp; pipeline</span>
+            <span class="hook-accent-block">that sell you in 90 days.</span>
           </h1>
-          <p class="hero-subline">You run the company. I write the words that bring people in.</p>
+          <p class="hero-subline">LinkedIn ghostwriting &amp; content strategy for B2B founders. You talk, I write, you approve.</p>
           <p class="hero-lead">Your voice. Quiet process. Inbound that shows up.</p>
           <div class="hero-proof-row" aria-label="Quick proof">
             <div class="hero-proof-chip">
@@ -3900,13 +3915,14 @@
           <article class="package featured" id="pkg-ghost">
             <span class="pkg-tag">Most requested</span>
             <div class="platform">Done-for-you · Ghostwriting</div>
-            <h3 class="display pkg-line">I write. <em>You run the company.</em></h3>
-            <div class="promise">Positioning, weekly posts, inbound on <strong>LinkedIn + X</strong> — without you living in the feed. <span>I write. You approve. Nothing ships without you.</span></div>
-            <div class="price-band">Fit first · then we talk numbers in DM</div>
+            <h3 class="display pkg-line">The 90-Day Founder Inbound Program</h3>
+            <div class="promise">Positioning, weekly posts, inbound on <strong>LinkedIn</strong> — without you living in the feed. X is an optional add-on. <span>I write. You approve. Nothing ships without you.</span></div>
+            <div class="price-band">Starts at €1,000 for month 1 · full details in DM</div>
+            <p class="price-note">Pay one month at a time. Stop after month 1 if it's not for you.</p>
             <div class="outcome-line">Best if you’re too busy building to own the content calendar.</div>
             <div class="badge-row">
               <span>LinkedIn</span>
-              <span>X</span>
+              <span>X optional</span>
               <span>35+ clients</span>
             </div>
             <ul>
@@ -3923,24 +3939,62 @@
           <article class="package" id="pkg-advise">
             <div class="platform">1:1 LinkedIn coaching</div>
             <h3 class="display pkg-line">You write. <em>I direct.</em></h3>
-            <div class="promise">Weekly 1:1 for founders who stay hands-on. <span>Profile, content system, DMs, reviews — you keep the craft, I keep the standard.</span></div>
+            <div class="promise">2 calls a month, a personal strategy and feedback on your posts. <span>Profile, content system, DMs, reviews — you keep the craft, I keep the standard.</span></div>
+            <div class="price-band">DM COACH for details.</div>
             <div class="outcome-line">Best if you want to stay the writer with a sharper LinkedIn system behind you.</div>
             <div class="badge-row">
               <span>1:1</span>
               <span>LinkedIn</span>
-              <span>Weekly</span>
+              <span>2 calls / month</span>
             </div>
             <ul>
               <li><strong>01 · Profile rebuild</strong> — headline, About, Featured rewritten around your offer</li>
               <li><strong>02 · Content system</strong> — pillars + 30-day plan built for your ICP</li>
               <li><strong>03 · DM pipeline</strong> — outbound + close framework so readers become calls</li>
-              <li><strong>04 · Weekly coaching</strong> — 1:1 call to review what’s working and plan next week</li>
+              <li><strong>04 · Coaching</strong> — 2 calls a month, a personal strategy and feedback on your posts</li>
             </ul>
             <div class="btn-row">
               <a class="btn btn-ghost" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "COACH"</a>
             </div>
           </article>
         </div>
+        <!-- TODO: replace PAID_CALENDLY_LINK with the paid Calendly URL for the €200 Power Session -->
+        <article class="package package-compact reveal" id="pkg-power">
+          <div class="platform">Not ready for a program?</div>
+          <h3 class="display pkg-line">1:1 LinkedIn Power Session · €200</h3>
+          <p>One hour. Profile, positioning and a 30-day content plan. You leave with a clear plan.</p>
+          <div class="btn-row">
+            <a class="btn btn-li" href="TODO_PASTE_PAID_CALENDLY_LINK">Book &amp; pay</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 90-DAY PROGRAM -->
+    <section id="program">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Ghostwriting · 90 days</span>
+          <h2 class="display">The 90-Day Founder Inbound Program</h2>
+        </div>
+        <div class="start-path reveal">
+          <article class="start-step is-first">
+            <div class="step-kicker">Month 1</div>
+            <h3>Foundation</h3>
+            <p>Profile rebuilt to convert. Positioning, offer and content strategy set. First posts live.</p>
+          </article>
+          <article class="start-step">
+            <div class="step-kicker">Month 2</div>
+            <h3>Momentum</h3>
+            <p>Weekly posts in your voice. Engagement with the right people. Your audience starts to know you.</p>
+          </article>
+          <article class="start-step">
+            <div class="step-kicker">Month 3</div>
+            <h3>Pipeline</h3>
+            <p>Inbound DMs and conversations from your ICP. Content that sells while you run the company.</p>
+          </article>
+        </div>
+        <p class="muted" style="text-align:center;margin:28px auto 0;max-width:640px;">You pay one month at a time, upfront. After month 1, you can stop and you owe nothing more.</p>
       </div>
     </section>
 
@@ -4037,12 +4091,12 @@
               </figure>
               <div class="own-channel-copy">
                 <div class="channel">LinkedIn</div>
-                <h3>18.7K followers · inbound channel</h3>
+                <h3>19K followers · inbound channel</h3>
                 <p>Ghostwriting offer live on the profile. The feed pulls views, DMs, and booked conversations.</p>
                 <div class="stats">
                   <span>1.01M impressions · 90d</span>
                   <span>798.0K · 28 days</span>
-                  <span>+35 clients</span>
+                  <span>35+ clients</span>
                 </div>
               </div>
             </article>
@@ -4056,7 +4110,7 @@
                 <p>Daily reps. Same voice. The channel that built the authority before LinkedIn scaled inbound.</p>
                 <div class="stats">
                   <span>5,668 followers</span>
-                  <span>40+ clients</span>
+                  <span>35+ clients</span>
                   <span>Daily system</span>
                 </div>
               </div>
@@ -4166,7 +4220,7 @@
                 <button type="button" class="play-btn" aria-label="Play Darius video"></button>
                 <div class="caption">
                   <h3>Darius</h3>
-                  <p class="outcome">From 60 to 340 followers in 2 weeks. The first real momentum on X.</p>
+                  <p class="outcome">20 → 200. The first real momentum on X.</p>
                 </div>
               </div>
             </article>
@@ -4763,7 +4817,7 @@
     </section>
 
     <!-- PROOF END · CLIENT NOTES -->
-    <section id="notes">
+    <section id="results">
       <div class="wrap">
         <div class="section-head center reveal">
           <span class="eyebrow">Proof · close</span>
@@ -4806,7 +4860,7 @@
             </figure>
             <figure class="shot-card">
               <img src="assets/images/client-stories/msg-02.jpg" alt="Patanza message" loading="lazy">
-              <figcaption>Patanza · 100 → 1,000</figcaption>
+              <figcaption>Patanza · 57 → 1,560 followers</figcaption>
             </figure>
             <figure class="shot-card">
               <img src="assets/images/testimonials/Mike%20(2).jpg" alt="Mike testimonial" loading="lazy">
@@ -4815,10 +4869,6 @@
             <figure class="shot-card">
               <img src="assets/images/testimonials/Glenn.jpg" alt="Glenn testimonial" loading="lazy">
               <figcaption>Glenn · Agency Owner</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Jack%20Moth.jpg" alt="Jack Moth testimonial" loading="lazy">
-              <figcaption>Jack Moth · Ghostwriting</figcaption>
             </figure>
             <figure class="shot-card">
               <img src="assets/images/testimonials/Alex.jpg" alt="Alex testimonial" loading="lazy">
@@ -4887,10 +4937,6 @@
             <figure class="shot-card">
               <img src="assets/images/client-stories/msg-04.jpg" alt="Mike message" loading="lazy">
               <figcaption>Mike · Message</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/msg-05.jpg" alt="Jack Moth message" loading="lazy">
-              <figcaption>Jack Moth · Message</figcaption>
             </figure>
             <figure class="shot-card">
               <img src="assets/images/client-stories/msg-06.jpg" alt="Glenn message" loading="lazy">
@@ -5067,7 +5113,7 @@
                 <img src="assets/images/proof-analytics/li-dec01-profile-analytics.png?v=20261201" alt="Profile — 18,700 followers, 480,893 post impressions in 7 days, 2,972 profile views" loading="lazy">
                 <div class="meta">
                   <h3>Profile · 480.9K</h3>
-                  <span class="metric">7 days · 2,972 profile views · 18.7K followers</span>
+                  <span class="metric">7 days · 2,972 profile views · 19K followers</span>
                 </div>
               </article>
               <article class="story-card featured">
@@ -5981,25 +6027,19 @@
           <details class="faq">
             <summary>How does pricing work?</summary>
             <div class="a">
-              Interested in the price? <strong>Send me a DM</strong> — write <strong>GHOST</strong> or <strong>COACH</strong>.
-              We talk fit first (offer, channel, goal), then I share numbers.
-              No public price list on purpose: fit first, price second.
+              The 90-Day Founder Inbound Program starts at €1,000 for month 1. You pay one month at a time, upfront. Coaching details are shared in DM. Want to start smaller? Book the €200 Power Session.
             </div>
           </details>
           <details class="faq">
             <summary>Is there a contract or lock-in?</summary>
             <div class="a">
-              Month-to-month. No lock-in. If it's not working, you walk.
-              Most of the value compounds after the foundation — so I'm direct: pulling out before 90 days
-              is usually when the system would have started paying off.
+              No long contracts. You pay one month at a time, upfront. After month 1, you can stop and you owe nothing more.
             </div>
           </details>
           <details class="faq">
             <summary>Can you guarantee the account will grow — or income?</summary>
             <div class="a">
-              No on specific income. No on guaranteed virality. Anyone who promises that is lying — take the money and run.
-              What I guarantee is the work: voice setup, consistent shipping, strategy, revisions, and communication.
-              Accounts that stay in the system for the 3-month horizon and take the work seriously grow. That's the honest version.
+              No on specific income. No on guaranteed virality. What you get is a clear system: voice setup, weekly posts, strategy and a monthly review. If month 1 doesn't feel right, you stop.
             </div>
           </details>
         </div>
@@ -6013,7 +6053,7 @@
           <span class="final-pill">Your next move</span>
           <h2 class="display">One DM. <em>That’s the whole application.</em></h2>
           <div class="hero-proof-row final-proof-row" aria-label="Closing proof" style="justify-content:center;margin:0 0 28px;">
-            <div class="hero-proof-chip"><strong>+35 clients</strong><span>Shipped</span></div>
+            <div class="hero-proof-chip"><strong>35+ clients</strong><span>Shipped</span></div>
             <div class="hero-proof-chip"><strong>1.01M</strong><span>Impressions · 90d</span></div>
             <div class="hero-proof-chip"><strong>434K</strong><span>One post · 99% OON</span></div>
           </div>
