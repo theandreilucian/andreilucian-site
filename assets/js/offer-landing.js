@@ -40,4 +40,27 @@
       video.play().catch(function () {});
     });
   });
+
+  // Re-apply hash targets after lazy images shift layout (e.g. /coaching → #pricing).
+  function scrollToHash() {
+    var id = (location.hash || "").replace(/^#/, "");
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.scrollIntoView({ block: "start" });
+  }
+
+  var hashPending = !!(location.hash || "").replace(/^#/, "");
+  if (hashPending) {
+    window.addEventListener("load", function () {
+      scrollToHash();
+      var tries = 0;
+      var timer = setInterval(function () {
+        scrollToHash();
+        tries += 1;
+        if (tries >= 8) clearInterval(timer);
+      }, 250);
+    });
+    window.addEventListener("hashchange", scrollToHash);
+  }
 })();
