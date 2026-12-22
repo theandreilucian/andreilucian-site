@@ -4349,6 +4349,7 @@
     .proof-carousel { margin-top: 4px; }
     .proof-carousel-track {
       display: flex;
+      align-items: flex-start;
       gap: 14px;
       overflow-x: auto;
       scroll-snap-type: x mandatory;
@@ -4364,15 +4365,20 @@
       flex: 0 0 calc((100% - 28px) / 3);
       scroll-snap-align: start;
       margin: 0;
+      display: flex;
+      flex-direction: column;
     }
     .proof-carousel-track .shot-card img {
       width: 100%;
-      height: 280px;
+      height: auto;
       max-height: 280px;
       min-height: 0;
       object-fit: contain;
-      object-position: top center;
+      object-position: center center;
       background: #07080c;
+    }
+    .proof-carousel-track .shot-card figcaption {
+      margin-top: 0;
     }
     .proof-carousel-nav {
       display: flex;
@@ -4394,12 +4400,12 @@
     }
     @media (max-width: 900px) {
       .proof-carousel-track .shot-card { flex-basis: calc((100% - 14px) / 2); }
-      .proof-carousel-track .shot-card img { height: 240px; max-height: 240px; }
+      .proof-carousel-track .shot-card img { height: auto; max-height: 240px; }
     }
     @media (max-width: 560px) {
       .proof-tabs { justify-content: flex-start; }
       .proof-carousel-track .shot-card { flex-basis: 86%; }
-      .proof-carousel-track .shot-card img { height: 200px; max-height: 200px; }
+      .proof-carousel-track .shot-card img { height: auto; max-height: 200px; }
       .proof-tab { padding: 8px 12px; font-size: 12px; }
       .proof-carousel-nav {
         padding-bottom: calc(78px + env(safe-area-inset-bottom));
@@ -4979,7 +4985,7 @@
         <div class="section-head center reveal">
           <span class="eyebrow">More proof</span>
           <h2 class="display">Client growth, notes, and DMs.</h2>
-          <p>Pick a group. Use the arrows to move through a few cards at a time.</p>
+          <p>Pick a group. Use the arrows to move through the cards.</p>
         </div>
 
         <div class="proof-tabs" role="tablist" aria-label="Proof groups" id="testimonials">
