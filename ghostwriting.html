@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/ghostwriting-premium.css?v=20261222flow">
+  <link rel="stylesheet" href="assets/css/ghostwriting-premium.css?v=20261222proof">
   <style>
     :root {
       --bg: #040405;
@@ -34,8 +34,8 @@
       --text: #f7f6f2;
       --muted: #9a9aa4;
       --line: rgba(255,255,255,0.09);
-      --accent: #5eead4;
-      --accent-dim: rgba(94,234,212,0.12);
+      --accent: #2BA3E6;
+      --accent-dim: rgba(43,163,230,0.12);
       --good: #6ee7a8;
       --bad: #f0a8a8;
       --radius: 16px;
@@ -49,9 +49,9 @@
     }
     body {
       background:
-        radial-gradient(1200px 640px at 6% -12%, rgba(94,234,212,0.14), transparent 58%),
+        radial-gradient(1200px 640px at 6% -12%, rgba(43,163,230,0.14), transparent 58%),
         radial-gradient(900px 520px at 96% 4%, rgba(255,255,255,0.05), transparent 50%),
-        radial-gradient(800px 560px at 50% 110%, rgba(94,234,212,0.05), transparent 55%),
+        radial-gradient(800px 560px at 50% 110%, rgba(43,163,230,0.05), transparent 55%),
         var(--bg);
       color: var(--text);
       font-family: "DM Sans", system-ui, sans-serif;
@@ -105,10 +105,10 @@
     .btn:hover { transform: translateY(-1px); }
     .btn-primary {
       background: var(--accent);
-      color: #041714;
-      box-shadow: 0 10px 32px rgba(94,234,212,0.22);
+      color: #fff;
+      box-shadow: 0 10px 32px rgba(43,163,230,0.22);
     }
-    .btn-primary:hover { background: #8af5e0; box-shadow: 0 14px 40px rgba(94,234,212,0.3); }
+    .btn-primary:hover { background: #4bb4ee; box-shadow: 0 14px 40px rgba(43,163,230,0.3); }
     .btn-ghost {
       background: transparent;
       border-color: var(--line);
@@ -157,13 +157,13 @@
     .nav-links a:hover { color: var(--text); background: rgba(255,255,255,0.06); }
     .nav-links a.nav-cta {
       background: var(--accent);
-      color: #04110f;
+      color: #fff;
       font-weight: 700;
       padding: 7px 14px;
     }
     .nav-links a.nav-cta:hover {
-      background: #8af5e0;
-      color: #04110f;
+      background: #4bb4ee;
+      color: #fff;
     }
 
     /* Hero */
@@ -236,7 +236,7 @@
     .hero h1 .brk {
       display: block;
       font-style: italic;
-      color: #b8f5e8;
+      color: #9fd0f3;
       margin-top: 0.12em;
     }
     .hero h1 em { font-style: italic; color: var(--accent); }
@@ -273,8 +273,8 @@
       transition: border-color .18s ease, background .18s ease, transform .18s ease;
     }
     .hero-lane:hover {
-      border-color: rgba(94,234,212,0.35);
-      background: rgba(94,234,212,0.06);
+      border-color: rgba(43,163,230,0.35);
+      background: rgba(43,163,230,0.06);
       transform: translateY(-1px);
     }
     .hero-lane.is-primary {
@@ -365,8 +365,8 @@
       gap: 6px;
       padding: 8px 12px;
       border-radius: 999px;
-      border: 1px solid rgba(94,234,212,0.28);
-      background: rgba(94,234,212,0.08);
+      border: 1px solid rgba(43,163,230,0.28);
+      background: rgba(43,163,230,0.08);
       color: var(--text);
       font-size: 13px;
     }
@@ -411,11 +411,11 @@
 
     .proof-vault {
       margin-top: 28px;
-      border: 1px solid rgba(94,234,212,0.35);
+      border: 1px solid rgba(43,163,230,0.35);
       border-radius: 18px;
-      background: linear-gradient(180deg, rgba(94,234,212,0.1), rgba(255,255,255,0.03));
+      background: linear-gradient(180deg, rgba(43,163,230,0.1), rgba(255,255,255,0.03));
       overflow: hidden;
-      box-shadow: 0 0 0 1px rgba(94,234,212,0.08), 0 12px 40px rgba(0,0,0,0.25);
+      box-shadow: 0 0 0 1px rgba(43,163,230,0.08), 0 12px 40px rgba(0,0,0,0.25);
     }
     .proof-vault > summary {
       list-style: none;
@@ -432,7 +432,7 @@
       transition: background .18s ease;
     }
     .proof-vault > summary:hover {
-      background: rgba(94,234,212,0.12);
+      background: rgba(43,163,230,0.12);
     }
     .proof-vault > summary::-webkit-details-marker { display: none; }
     .proof-vault > summary::after {
@@ -445,7 +445,7 @@
       padding: 0 14px;
       border-radius: 999px;
       background: var(--accent);
-      color: #04110f;
+      color: #fff;
       font-size: 13px;
       font-weight: 800;
       letter-spacing: 0.02em;
@@ -476,8 +476,8 @@
       font-weight: 650;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: rgba(94,234,212,0.88);
-      border: 1px solid rgba(94,234,212,0.16);
+      color: rgba(43,163,230,0.88);
+      border: 1px solid rgba(43,163,230,0.16);
       background: transparent;
       border-radius: 999px;
       padding: 7px 12px;
@@ -551,12 +551,12 @@
       position: relative;
       border-radius: 22px;
       overflow: hidden;
-      border: 1px solid rgba(94,234,212,0.28);
+      border: 1px solid rgba(43,163,230,0.28);
       background: #0a0a0c;
       box-shadow:
         0 0 0 1px rgba(0,0,0,0.4),
         0 28px 60px rgba(0,0,0,0.55),
-        0 0 80px rgba(94,234,212,0.12);
+        0 0 80px rgba(43,163,230,0.12);
       margin-bottom: 18px;
     }
     .hero-portrait-wrap::after {
@@ -565,7 +565,7 @@
       inset: 0;
       background:
         linear-gradient(180deg, transparent 55%, rgba(7,7,8,0.92) 100%),
-        radial-gradient(60% 40% at 70% 20%, rgba(94,234,212,0.12), transparent 70%);
+        radial-gradient(60% 40% at 70% 20%, rgba(43,163,230,0.12), transparent 70%);
       pointer-events: none;
     }
     .portrait {
@@ -591,7 +591,7 @@
       text-transform: uppercase;
       color: var(--accent);
       background: rgba(7,7,8,0.72);
-      border: 1px solid rgba(94,234,212,0.35);
+      border: 1px solid rgba(43,163,230,0.35);
       padding: 8px 12px;
       border-radius: 999px;
       backdrop-filter: blur(8px);
@@ -626,7 +626,7 @@
       place-items: center;
       font-size: 12px;
       font-weight: 800;
-      color: #041714;
+      color: #fff;
       background: var(--accent);
     }
     .how-works .hw-step p {
@@ -661,11 +661,11 @@
       margin-bottom: 16px;
       padding: 8px 14px;
       border-radius: 999px;
-      border: 1px solid rgba(94,234,212,0.28);
-      background: rgba(94,234,212,0.08);
+      border: 1px solid rgba(43,163,230,0.28);
+      background: rgba(43,163,230,0.08);
       font-size: 12px;
       font-weight: 650;
-      color: #c9f7ee;
+      color: #c5e4f7;
       letter-spacing: 0.02em;
     }
     .selectivity::before {
@@ -674,7 +674,7 @@
       height: 7px;
       border-radius: 50%;
       background: var(--accent);
-      box-shadow: 0 0 10px rgba(94,234,212,0.7);
+      box-shadow: 0 0 10px rgba(43,163,230,0.7);
     }
 
     /* Sections */
@@ -690,7 +690,7 @@
     .section-head p { color: var(--muted); font-size: 17px; line-height: 1.65; }
     .mark {
       display: inline;
-      background: rgba(94,234,212,0.22);
+      background: rgba(43,163,230,0.22);
       color: var(--text);
       box-decoration-break: clone;
       -webkit-box-decoration-break: clone;
@@ -701,7 +701,7 @@
     /* Light proof band (Growth Ghost arrangement, cyan system) */
     .band-light {
       background:
-        radial-gradient(900px 420px at 50% 0%, rgba(94,234,212,0.12), transparent 55%),
+        radial-gradient(900px 420px at 50% 0%, rgba(43,163,230,0.12), transparent 55%),
         #e8eef0;
       color: #0e1a1c;
     }
@@ -741,7 +741,7 @@
     }
     .mid-cta .btn-primary {
       background: var(--accent);
-      color: #04110f;
+      color: #fff;
       border-color: transparent;
       font-weight: 700;
     }
@@ -821,13 +821,13 @@
       place-items: center;
     }
     .stories-btn:hover {
-      border-color: rgba(94,234,212,0.45);
+      border-color: rgba(43,163,230,0.45);
       color: var(--accent);
     }
     /* Videos + testimonials live inside dark Client Results */
     #proof .proof-extras .result-story .media {
-      border-color: rgba(94,234,212,0.28);
-      box-shadow: 0 20px 50px rgba(0,0,0,0.45), 0 0 0 1px rgba(94,234,212,0.08);
+      border-color: rgba(43,163,230,0.28);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.45), 0 0 0 1px rgba(43,163,230,0.08);
     }
     #proof .proof-extras .block-label { color: var(--accent); }
     #proof .proof-extras .block-sub { color: var(--muted); }
@@ -844,7 +844,7 @@
     #proof .proof-extras .shot-card figcaption { color: #c5d0d2; }
     #proof .proof-extras .shot-card .quote-read { color: #a8b6b8; }
     #proof .proof-extras .mid-cta .btn-ghost {
-      border-color: rgba(94,234,212,0.35);
+      border-color: rgba(43,163,230,0.35);
       color: #e8eeef;
     }
     .result-story .media {
@@ -852,7 +852,7 @@
       border-radius: 22px;
       overflow: hidden;
       background: #0b0c0f;
-      border: 1px solid rgba(94,234,212,0.28);
+      border: 1px solid rgba(43,163,230,0.28);
       position: relative;
       width: 100%;
       aspect-ratio: 3 / 4;
@@ -904,7 +904,7 @@
       width: 64px;
       height: 64px;
       border-radius: 50%;
-      background: rgba(94,234,212,0.92);
+      background: rgba(43,163,230,0.92);
       box-shadow: 0 12px 36px rgba(0,0,0,0.45);
     }
     .result-story .media .play-btn::after {
@@ -928,7 +928,7 @@
       border-radius: 28px;
       border: 1px solid rgba(255,255,255,0.08);
       background:
-        radial-gradient(500px 220px at 50% 0%, rgba(94,234,212,0.1), transparent 65%),
+        radial-gradient(500px 220px at 50% 0%, rgba(43,163,230,0.1), transparent 65%),
         rgba(255,255,255,0.025);
     }
     .flag-quote p {
@@ -1025,14 +1025,14 @@
     }
     .package:hover { border-color: rgba(255,255,255,0.16); transform: translateY(-2px); }
     .package.featured {
-      border-color: rgba(94,234,212,0.5);
+      border-color: rgba(43,163,230,0.5);
       background:
-        linear-gradient(180deg, rgba(94,234,212,0.12), transparent 42%),
+        linear-gradient(180deg, rgba(43,163,230,0.12), transparent 42%),
         var(--bg-2);
       box-shadow:
-        0 0 0 1px rgba(94,234,212,0.12),
+        0 0 0 1px rgba(43,163,230,0.12),
         0 28px 70px rgba(0,0,0,0.4),
-        0 0 80px rgba(94,234,212,0.08);
+        0 0 80px rgba(43,163,230,0.08);
     }
     .package .pkg-tag {
       position: absolute;
@@ -1042,7 +1042,7 @@
       font-weight: 800;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: #041714;
+      color: #fff;
       background: var(--accent);
       padding: 6px 10px;
       border-radius: 999px;
@@ -1166,7 +1166,7 @@
       color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px;
     }
     .package.featured .badge-row span {
-      border-color: rgba(94,234,212,0.28); color: #c9f7ee;
+      border-color: rgba(43,163,230,0.28); color: #c5e4f7;
     }
     .package .btn-row {
       display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto;
@@ -1244,7 +1244,7 @@
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--accent);
-      border: 1px solid rgba(94,234,212,0.35);
+      border: 1px solid rgba(43,163,230,0.35);
       padding: 6px 12px;
       border-radius: 999px;
       margin-bottom: 18px;
@@ -1369,7 +1369,7 @@
       transition: border-color .2s ease, transform .2s ease;
     }
     .story-card:hover {
-      border-color: rgba(94,234,212,0.35);
+      border-color: rgba(43,163,230,0.35);
       transform: translateY(-3px);
     }
     .story-card.featured { flex: 0 0 min(560px, 90vw); }
@@ -1403,8 +1403,8 @@
       font-size: 11px;
       font-weight: 700;
       color: var(--accent);
-      background: rgba(94,234,212,0.12);
-      border: 1px solid rgba(94,234,212,0.25);
+      background: rgba(43,163,230,0.12);
+      border: 1px solid rgba(43,163,230,0.25);
       padding: 4px 9px;
       border-radius: 999px;
     }
@@ -1648,8 +1648,8 @@
       font-weight: 700;
       letter-spacing: 0.04em;
       text-transform: uppercase;
-      color: #c9f7ee;
-      border: 1px solid rgba(94,234,212,0.28);
+      color: #c5e4f7;
+      border: 1px solid rgba(43,163,230,0.28);
       border-radius: 999px;
       padding: 6px 10px;
     }
@@ -1757,7 +1757,7 @@
       margin: 0;
       overflow: hidden;
       background:
-        linear-gradient(180deg, rgba(94,234,212,0.06), transparent 40%),
+        linear-gradient(180deg, rgba(43,163,230,0.06), transparent 40%),
         #0a0b0e;
       border: none;
       min-height: 0;
@@ -1842,9 +1842,9 @@
       padding: 18px 22px;
       border-radius: 22px;
       background:
-        linear-gradient(135deg, rgba(94,234,212,0.08), transparent 45%),
+        linear-gradient(135deg, rgba(43,163,230,0.08), transparent 45%),
         rgba(255,255,255,0.03);
-      border: 1px solid rgba(94,234,212,0.26);
+      border: 1px solid rgba(43,163,230,0.26);
       box-shadow: 0 20px 50px rgba(0,0,0,0.32);
     }
     .offer-bar .ob-item { display: grid; gap: 4px; min-width: 110px; }
@@ -1884,7 +1884,7 @@
     .case-avatar {
       width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
       background:
-        linear-gradient(135deg, rgba(94,234,212,0.35), rgba(255,255,255,0.08)),
+        linear-gradient(135deg, rgba(43,163,230,0.35), rgba(255,255,255,0.08)),
         repeating-linear-gradient(45deg, #2a2a30 0 4px, #1a1a1e 4px 8px);
       border: 1px solid rgba(255,255,255,0.12);
     }
@@ -1905,7 +1905,7 @@
       font-size: 12px; font-weight: 700;
       padding: 7px 12px; border-radius: 999px;
       background: var(--accent-dim); color: var(--accent);
-      border: 1px solid rgba(94,234,212,0.22);
+      border: 1px solid rgba(43,163,230,0.22);
     }
     .case-shot {
       position: relative;
@@ -2103,7 +2103,7 @@
         linear-gradient(160deg, #1c1f27 0%, #0a0b0e 100%);
       box-shadow:
         0 14px 28px rgba(0,0,0,0.55),
-        0 0 0 1px rgba(94,234,212,0.22),
+        0 0 0 1px rgba(43,163,230,0.22),
         inset 0 1px 0 rgba(255,255,255,0.1);
       overflow: hidden;
       position: relative;
@@ -2114,7 +2114,7 @@
       inset: auto 12% 8% 12%;
       height: 18%;
       border-radius: 50%;
-      background: radial-gradient(ellipse, rgba(94,234,212,0.25), transparent 70%);
+      background: radial-gradient(ellipse, rgba(43,163,230,0.25), transparent 70%);
       filter: blur(6px);
       pointer-events: none;
     }
@@ -2122,7 +2122,7 @@
       width: 58px;
       height: 58px;
       object-fit: contain;
-      filter: drop-shadow(0 6px 12px rgba(94,234,212,0.28));
+      filter: drop-shadow(0 6px 12px rgba(43,163,230,0.28));
       position: relative;
       z-index: 1;
     }
@@ -2169,7 +2169,7 @@
       border-radius: 10px;
       padding: 22px 16px;
       text-align: center;
-      background: rgba(94,234,212,0.03);
+      background: rgba(43,163,230,0.03);
     }
     .track-cell strong {
       display: block;
@@ -2202,9 +2202,9 @@
     .magnet-panel {
       min-height: 280px;
       border-radius: 18px;
-      border: 1px solid rgba(94,234,212,0.35);
+      border: 1px solid rgba(43,163,230,0.35);
       background:
-        radial-gradient(ellipse at 30% 40%, rgba(94,234,212,0.18), transparent 55%),
+        radial-gradient(ellipse at 30% 40%, rgba(43,163,230,0.18), transparent 55%),
         linear-gradient(145deg, #0c1a1a, #050608 60%);
       display: grid;
       place-items: center;
@@ -2242,8 +2242,8 @@
       right: 12%;
       top: 48px;
       height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(94,234,212,0.55), transparent);
-      box-shadow: 0 0 18px rgba(94,234,212,0.35);
+      background: linear-gradient(90deg, transparent, rgba(43,163,230,0.55), transparent);
+      box-shadow: 0 0 18px rgba(43,163,230,0.35);
       pointer-events: none;
     }
     @media (min-width: 901px) {
@@ -2287,7 +2287,7 @@
         left: 50%;
         width: 1px;
         height: 18px;
-        background: rgba(94,234,212,0.45);
+        background: rgba(43,163,230,0.45);
         transform: translate(-50%, -100%);
       }
     }
@@ -2301,13 +2301,13 @@
       color: var(--accent);
       background:
         radial-gradient(circle at 32% 28%, rgba(255,255,255,0.16), transparent 40%),
-        radial-gradient(circle at 50% 55%, rgba(94,234,212,0.2), transparent 62%),
+        radial-gradient(circle at 50% 55%, rgba(43,163,230,0.2), transparent 62%),
         linear-gradient(160deg, #1a1d24, #070809);
-      border: 1px solid rgba(94,234,212,0.4);
+      border: 1px solid rgba(43,163,230,0.4);
       box-shadow:
         0 16px 32px rgba(0,0,0,0.55),
-        0 0 0 8px rgba(94,234,212,0.06),
-        0 0 40px rgba(94,234,212,0.18),
+        0 0 0 8px rgba(43,163,230,0.06),
+        0 0 40px rgba(43,163,230,0.18),
         inset 0 1px 0 rgba(255,255,255,0.12);
       overflow: hidden;
     }
@@ -2318,7 +2318,7 @@
       width: 34px;
       height: 34px;
       object-fit: contain;
-      filter: drop-shadow(0 8px 14px rgba(94,234,212,0.3));
+      filter: drop-shadow(0 8px 14px rgba(43,163,230,0.3));
     }
     @media (min-width: 901px) {
       .process-orb img { width: 58px; height: 58px; }
@@ -2350,10 +2350,10 @@
     .process-card {
       position: relative;
       background: linear-gradient(180deg, #1a1d26, #13151c);
-      border: 1px solid rgba(94,234,212,0.45);
+      border: 1px solid rgba(43,163,230,0.45);
       border-radius: 18px;
       padding: 32px 30px 28px;
-      box-shadow: 0 24px 60px rgba(0,0,0,0.35), 0 0 0 1px rgba(94,234,212,0.06);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.35), 0 0 0 1px rgba(43,163,230,0.06);
     }
     .process-card .step-mark {
       position: absolute;
@@ -2411,8 +2411,8 @@
       width: 20px;
       height: 20px;
       border-radius: 50%;
-      background: rgba(94,234,212,0.15);
-      border: 1px solid rgba(94,234,212,0.4);
+      background: rgba(43,163,230,0.15);
+      border: 1px solid rgba(43,163,230,0.4);
       color: var(--accent);
       font-size: 14px;
       font-weight: 700;
@@ -2444,17 +2444,17 @@
       margin: 0 auto 22px;
       border-radius: 22px;
       background: #050506;
-      border: 1px solid rgba(94,234,212,0.28);
+      border: 1px solid rgba(43,163,230,0.28);
       box-shadow:
         0 0 0 1px rgba(0,0,0,0.45),
-        0 0 40px rgba(94,234,212,0.18),
+        0 0 40px rgba(43,163,230,0.18),
         0 18px 40px rgba(0,0,0,0.35);
     }
     .g-mark img {
       width: 64px;
       height: 64px;
       object-fit: contain;
-      filter: drop-shadow(0 0 10px rgba(94,234,212,0.35));
+      filter: drop-shadow(0 0 10px rgba(43,163,230,0.35));
     }
     .g-panel h2 {
       font-size: clamp(36px, 5.5vw, 52px);
@@ -2493,8 +2493,8 @@
       color: #f2f2f0;
     }
     .g-path.yes {
-      border-color: rgba(94,234,212,0.35);
-      background: rgba(94,234,212,0.07);
+      border-color: rgba(43,163,230,0.35);
+      background: rgba(43,163,230,0.07);
     }
     .g-path.no {
       border-color: rgba(240,168,168,0.25);
@@ -2643,14 +2643,14 @@
       margin: 0 auto;
       padding: 56px 48px 48px;
       border-radius: 28px;
-      border: 1px solid rgba(94,234,212,0.22);
+      border: 1px solid rgba(43,163,230,0.22);
       background:
-        radial-gradient(720px 320px at 50% -8%, rgba(94,234,212,0.16), transparent 58%),
+        radial-gradient(720px 320px at 50% -8%, rgba(43,163,230,0.16), transparent 58%),
         linear-gradient(165deg, rgba(18,22,24,0.95) 0%, rgba(8,9,11,0.98) 55%, rgba(6,7,8,1) 100%);
       box-shadow:
         0 0 0 1px rgba(0,0,0,0.5),
         0 40px 100px rgba(0,0,0,0.45),
-        0 0 80px rgba(94,234,212,0.06);
+        0 0 80px rgba(43,163,230,0.06);
       overflow: hidden;
     }
     .final-panel::before {
@@ -2673,8 +2673,8 @@
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--accent);
-      border: 1px solid rgba(94,234,212,0.35);
-      background: rgba(94,234,212,0.06);
+      border: 1px solid rgba(43,163,230,0.35);
+      background: rgba(43,163,230,0.06);
       padding: 9px 16px;
       border-radius: 999px;
       margin-bottom: 26px;
@@ -2686,7 +2686,7 @@
       height: 6px;
       border-radius: 50%;
       background: var(--accent);
-      box-shadow: 0 0 12px rgba(94,234,212,0.8);
+      box-shadow: 0 0 12px rgba(43,163,230,0.8);
     }
     .final h2 {
       font-size: clamp(38px, 6.2vw, 58px);
@@ -2701,7 +2701,7 @@
     .final h2 em {
       display: block;
       font-style: italic;
-      color: #b8f5e8;
+      color: #9fd0f3;
       font-family: "Instrument Serif", Georgia, serif;
       font-weight: 400;
       margin-top: 0.08em;
@@ -2721,7 +2721,7 @@
       padding: 18px 22px;
       text-align: left;
       border-radius: 16px;
-      border: 1px solid rgba(94,234,212,0.28);
+      border: 1px solid rgba(43,163,230,0.28);
       background: rgba(0,0,0,0.45);
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.04);
     }
@@ -2767,7 +2767,7 @@
     .btn-final:hover {
       background: #e8fffa;
       border-color: #e8fffa;
-      color: #041714;
+      color: #fff;
     }
     .final-split {
       display: flex;
@@ -2795,7 +2795,7 @@
       padding: 10px 12px 10px 18px;
       border-radius: 999px;
       background: rgba(10,11,14,0.92);
-      border: 1px solid rgba(94,234,212,0.35);
+      border: 1px solid rgba(43,163,230,0.35);
       box-shadow: 0 18px 50px rgba(0,0,0,0.45);
       backdrop-filter: blur(14px);
       max-width: calc(100% - 24px);
@@ -2849,8 +2849,8 @@
     }
     footer .footer-social a:hover {
       color: var(--accent);
-      border-color: rgba(94,234,212,0.4);
-      background: rgba(94,234,212,0.08);
+      border-color: rgba(43,163,230,0.4);
+      background: rgba(43,163,230,0.08);
     }
     footer .footer-social svg {
       width: 16px;
@@ -3039,7 +3039,7 @@
       border-radius: 22px;
       border: 1px solid rgba(255,255,255,0.08);
       background:
-        linear-gradient(165deg, rgba(94,234,212,0.08), transparent 42%),
+        linear-gradient(165deg, rgba(43,163,230,0.08), transparent 42%),
         var(--bg-2);
       min-height: 100%;
     }
@@ -3091,7 +3091,7 @@
         left: 12%;
         right: 12%;
         height: 1px;
-        background: linear-gradient(90deg, transparent, rgba(94,234,212,0.35), transparent);
+        background: linear-gradient(90deg, transparent, rgba(43,163,230,0.35), transparent);
         pointer-events: none;
         z-index: 0;
       }
@@ -3101,9 +3101,9 @@
       z-index: 1;
       padding: 28px 24px 24px;
       border-radius: 22px;
-      border: 1px solid rgba(94,234,212,0.18);
+      border: 1px solid rgba(43,163,230,0.18);
       background:
-        radial-gradient(120% 80% at 0% 0%, rgba(94,234,212,0.12), transparent 55%),
+        radial-gradient(120% 80% at 0% 0%, rgba(43,163,230,0.12), transparent 55%),
         linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.015));
       min-height: 210px;
       display: flex;
@@ -3111,7 +3111,7 @@
       transition: border-color .18s ease, transform .18s ease;
     }
     .start-step:hover {
-      border-color: rgba(94,234,212,0.4);
+      border-color: rgba(43,163,230,0.4);
       transform: translateY(-2px);
     }
     .start-step.is-first {
@@ -3130,7 +3130,7 @@
       height: 44px;
       margin-bottom: 18px;
       border-radius: 999px;
-      border: 1px solid rgba(94,234,212,0.35);
+      border: 1px solid rgba(43,163,230,0.35);
       background: rgba(4,17,15,0.65);
       font-family: "Instrument Serif", Georgia, serif;
       font-size: 20px;
@@ -3142,7 +3142,7 @@
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: rgba(94,234,212,0.85);
+      color: rgba(43,163,230,0.85);
       margin-bottom: 8px;
     }
     .start-step.is-first .step-kicker { color: #8ec4f0; }
@@ -3173,8 +3173,8 @@
       margin-top: 28px;
       padding: 22px 22px;
       border-radius: 20px;
-      border: 1px solid rgba(94,234,212,0.28);
-      background: linear-gradient(180deg, rgba(94,234,212,0.08), rgba(255,255,255,0.02));
+      border: 1px solid rgba(43,163,230,0.28);
+      background: linear-gradient(180deg, rgba(43,163,230,0.08), rgba(255,255,255,0.02));
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -3219,10 +3219,10 @@
       transform: translateY(-2px);
     }
     .dm-lane.ghost {
-      border-color: rgba(94,234,212,0.4);
+      border-color: rgba(43,163,230,0.4);
       background:
-        linear-gradient(160deg, rgba(94,234,212,0.14), rgba(94,234,212,0.03) 42%, rgba(0,0,0,0.25));
-      box-shadow: 0 18px 50px rgba(0,0,0,0.28), inset 0 1px 0 rgba(94,234,212,0.12);
+        linear-gradient(160deg, rgba(43,163,230,0.14), rgba(43,163,230,0.03) 42%, rgba(0,0,0,0.25));
+      box-shadow: 0 18px 50px rgba(0,0,0,0.28), inset 0 1px 0 rgba(43,163,230,0.12);
     }
     .dm-lane.advise {
       border-color: rgba(255,255,255,0.12);
@@ -3269,12 +3269,12 @@
 
     .package .outcome-line {
       font-size: 14px;
-      color: #c9f7ee;
+      color: #c5e4f7;
       font-weight: 600;
       padding: 12px 14px;
       border-radius: 12px;
-      background: rgba(94,234,212,0.08);
-      border: 1px solid rgba(94,234,212,0.18);
+      background: rgba(43,163,230,0.08);
+      border: 1px solid rgba(43,163,230,0.18);
       line-height: 1.45;
     }
     .hero-card .hero-aside-copy { display: none; }
@@ -3290,16 +3290,16 @@
       .hero-portrait-wrap { animation: none; }
     }
     .sticky-apply {
-      border: 1px solid rgba(94,234,212,0.22);
-      box-shadow: 0 16px 50px rgba(0,0,0,0.45), 0 0 40px rgba(94,234,212,0.08);
+      border: 1px solid rgba(43,163,230,0.22);
+      box-shadow: 0 16px 50px rgba(0,0,0,0.45), 0 0 40px rgba(43,163,230,0.08);
     }
     .dm-script {
       max-width: 640px;
       margin: 28px auto 0;
       padding: 22px 24px;
       border-radius: 20px;
-      border: 1px solid rgba(94,234,212,0.3);
-      background: linear-gradient(180deg, rgba(94,234,212,0.1), rgba(0,0,0,0.2));
+      border: 1px solid rgba(43,163,230,0.3);
+      background: linear-gradient(180deg, rgba(43,163,230,0.1), rgba(0,0,0,0.2));
       text-align: center;
     }
     .dm-script-label {
@@ -3321,7 +3321,7 @@
     /* —— Premium surfaces: process / guarantee / ops / solve / FAQ —— */
     .process-card {
       background:
-        linear-gradient(165deg, rgba(94,234,212,0.07), transparent 38%),
+        linear-gradient(165deg, rgba(43,163,230,0.07), transparent 38%),
         linear-gradient(180deg, #171a22 0%, #0f1116 100%);
       border: 1px solid rgba(255,255,255,0.1);
       border-radius: 24px;
@@ -3332,11 +3332,11 @@
       transition: border-color .25s ease, transform .25s ease, box-shadow .25s ease;
     }
     .process-card:hover {
-      border-color: rgba(94,234,212,0.35);
+      border-color: rgba(43,163,230,0.35);
       transform: translateY(-3px);
       box-shadow:
         0 36px 80px rgba(0,0,0,0.48),
-        0 0 48px rgba(94,234,212,0.06);
+        0 0 48px rgba(43,163,230,0.06);
     }
     .process-card h3 {
       font-family: "Instrument Serif", Georgia, serif;
@@ -3363,9 +3363,9 @@
     }
     .process-orb {
       box-shadow:
-        0 0 0 1px rgba(94,234,212,0.28),
+        0 0 0 1px rgba(43,163,230,0.28),
         0 18px 40px rgba(0,0,0,0.45),
-        0 0 36px rgba(94,234,212,0.12);
+        0 0 36px rgba(43,163,230,0.12);
     }
 
     .g-panel {
@@ -3373,7 +3373,7 @@
       border-radius: 32px;
       border: 1px solid rgba(255,255,255,0.08);
       background:
-        radial-gradient(600px 280px at 50% 0%, rgba(94,234,212,0.1), transparent 60%),
+        radial-gradient(600px 280px at 50% 0%, rgba(43,163,230,0.1), transparent 60%),
         linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
       box-shadow: 0 40px 100px rgba(0,0,0,0.35);
     }
@@ -3403,7 +3403,7 @@
       transition: border-color .2s ease, transform .2s ease;
     }
     .g-reason:hover {
-      border-color: rgba(94,234,212,0.28);
+      border-color: rgba(43,163,230,0.28);
       transform: translateY(-2px);
     }
     .g-reason h3 { font-size: 26px; }
@@ -3424,7 +3424,7 @@
     .solve-card:hover,
     .ops-item:hover,
     .filter-card:hover {
-      border-color: rgba(94,234,212,0.28);
+      border-color: rgba(43,163,230,0.28);
       transform: translateY(-2px);
       box-shadow: 0 28px 60px rgba(0,0,0,0.36);
     }
@@ -3470,8 +3470,8 @@
     }
     details.faq:hover,
     details.faq[open] {
-      border-color: rgba(94,234,212,0.28);
-      background: rgba(94,234,212,0.04);
+      border-color: rgba(43,163,230,0.28);
+      background: rgba(43,163,230,0.04);
     }
     details.faq summary {
       font-size: 16px;
@@ -3485,13 +3485,13 @@
     .final-panel {
       padding: 72px 40px 60px;
       border-radius: 36px;
-      border: 1px solid rgba(94,234,212,0.18);
+      border: 1px solid rgba(43,163,230,0.18);
       background:
-        radial-gradient(560px 300px at 50% -10%, rgba(94,234,212,0.16), transparent 58%),
+        radial-gradient(560px 300px at 50% -10%, rgba(43,163,230,0.16), transparent 58%),
         linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.012));
       box-shadow:
         0 50px 120px rgba(0,0,0,0.45),
-        0 0 80px rgba(94,234,212,0.06);
+        0 0 80px rgba(43,163,230,0.06);
     }
     .dm-lane {
       backdrop-filter: blur(8px);
@@ -3499,7 +3499,7 @@
     }
     .dm-lane:hover {
       transform: translateY(-2px);
-      border-color: rgba(94,234,212,0.4);
+      border-color: rgba(43,163,230,0.4);
     }
 
     #outcomes,
@@ -3936,7 +3936,7 @@
       padding: 16px;
       border-radius: 14px;
       background: var(--accent-dim);
-      border: 1px solid rgba(94,234,212,0.28);
+      border: 1px solid rgba(43,163,230,0.28);
       color: var(--text);
       font-weight: 600;
     }
@@ -4096,6 +4096,53 @@
     @media (max-width: 560px) {
       section { padding: 28px 0 !important; }
       .hero { padding: 14px 0 8px !important; }
+    }
+
+    /* Restored proof walls */
+    .client-notes { margin-top: 36px; }
+    .proof-group { margin-top: 40px; }
+    .proof-group-head { margin: 0 0 16px; text-align: left; }
+    .proof-group-head .own-case-label { text-align: left; margin-bottom: 8px; }
+    .proof-group-title {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(22px, 3vw, 30px);
+      letter-spacing: -0.02em;
+      margin: 6px 0 6px;
+    }
+    .proof-group-head .block-sub {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+      text-align: left;
+      max-width: none;
+    }
+    .proof-restore-grid { max-width: none; margin: 0; gap: 14px; align-items: start; }
+    .proof-restore-grid .shot-card img {
+      min-height: 0;
+      max-height: none;
+      height: auto;
+      object-fit: contain;
+      background: #0a0a0b;
+    }
+    .client-results-grid { align-items: start; }
+    .client-results-grid .shot-card img { max-height: none; }
+    .proof-restore-grid .shot-card figcaption {
+      font-size: 13px !important;
+      font-weight: 600;
+      padding: 10px 12px 12px !important;
+      color: var(--muted);
+    }
+    #results .own-case-grid {
+      grid-template-columns: repeat(3, 1fr);
+      max-width: none;
+    }
+    @media (max-width: 900px) {
+      .proof-restore-grid, .shot-grid-3 { grid-template-columns: 1fr 1fr; }
+      #results .own-case-grid { grid-template-columns: 1fr; max-width: none; }
+    }
+    @media (max-width: 560px) {
+      .proof-restore-grid, .shot-grid-3 { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -4284,6 +4331,129 @@
             <button type="button" class="stories-btn" id="videoNext" aria-label="Next video">›</button>
           </div>
         </div>
+
+        <div class="client-notes reveal" id="testimonials">
+          <div class="proof-group-head">
+            <div class="own-case-label">Client notes</div>
+            <h3 class="proof-group-title">Screenshots, messages, and before → after.</h3>
+            <p class="block-sub">Every client note that used to live on this page. Click any image to enlarge.</p>
+          </div>
+          <div class="shot-grid shot-grid-3 proof-restore-grid ">
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Sean%20-%20LinkedIn%20Ghostwriting%20Testimonial.jpg" alt="Sean LinkedIn ghostwriting testimonial" loading="lazy" decoding="async">
+              <figcaption>Sean · LinkedIn Ghostwriting</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Mike%20(2).jpg" alt="Mike testimonial" loading="lazy" decoding="async">
+              <figcaption>Mike · Personal Branding Coach</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Glenn.jpg" alt="Glenn testimonial" loading="lazy" decoding="async">
+              <figcaption>Glenn · Agency Owner</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Alex.jpg" alt="Alex testimonial" loading="lazy" decoding="async">
+              <figcaption>Alex · Brand Strategist</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Alex%20Stefan.jpg" alt="Alex Stefan testimonial" loading="lazy" decoding="async">
+              <figcaption>Alex Stefan · Real Estate Investor</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Andrei%20Matei.jpg" alt="Andrei Matei testimonial" loading="lazy" decoding="async">
+              <figcaption>Andrei Matei · Digital Marketer</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Dan%20Munteanu.jpg" alt="Dan Munteanu testimonial" loading="lazy" decoding="async">
+              <figcaption>Dan Munteanu · Content Strategist</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/David.jpg" alt="David testimonial" loading="lazy" decoding="async">
+              <figcaption>David · Content Creator</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Ioanaa%20(2).jpg" alt="Ioana testimonial" loading="lazy" decoding="async">
+              <figcaption>Ioana · Ghostwriter on X</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Matei.jpg" alt="Matei testimonial" loading="lazy" decoding="async">
+              <figcaption>Matei · Ecommerce Founder</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Miguel.jpg" alt="Miguel testimonial" loading="lazy" decoding="async">
+              <figcaption>Miguel</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Patanzaa.jpg" alt="Patanzaa testimonial" loading="lazy" decoding="async">
+              <figcaption>Patanzaa · Digital Writer</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Roxana.jpg" alt="Roxana testimonial" loading="lazy" decoding="async">
+              <figcaption>Roxana</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Sava.jpg" alt="Sava testimonial" loading="lazy" decoding="async">
+              <figcaption>Sava</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Shahzod.jpg" alt="Shahzod testimonial" loading="lazy" decoding="async">
+              <figcaption>Shahzod · Growth Strategist</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Shahzodd.jpg" alt="Shahzodd testimonial" loading="lazy" decoding="async">
+              <figcaption>Shahzodd · Growth Strategist</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Upwork%20Project.jpg" alt="Upwork project case study" loading="lazy" decoding="async">
+              <figcaption>Upwork Project · Case Study</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/msg-02.jpg" alt="Patanza message" loading="lazy" decoding="async">
+              <figcaption>Patanza · 57 → 1,560 followers</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/msg-01.jpg" alt="Client message" loading="lazy" decoding="async">
+              <figcaption>Client message</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/msg-03.jpg" alt="Sean LinkedIn message" loading="lazy" decoding="async">
+              <figcaption>Sean · LinkedIn message</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/msg-04.jpg" alt="Mike message" loading="lazy" decoding="async">
+              <figcaption>Mike · Message</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/msg-06.jpg" alt="Glenn message" loading="lazy" decoding="async">
+              <figcaption>Glenn · Message</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Before%20-%20After%20transformation/an.jpg" alt="Before after transformation" loading="lazy" decoding="async">
+              <figcaption>Before → after</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Andrei.jpg" alt="Andrei before after" loading="lazy" decoding="async">
+              <figcaption>Andrei · Before → after</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Ioana.jpg" alt="Ioana before after" loading="lazy" decoding="async">
+              <figcaption>Ioana · Before → after</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Mike.jpg" alt="Mike before after" loading="lazy" decoding="async">
+              <figcaption>Mike · Before → after</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Patanza.jpg" alt="Patanza before after" loading="lazy" decoding="async">
+              <figcaption>Patanza · Before → after</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Sultan.jpg" alt="Sultan before after" loading="lazy" decoding="async">
+              <figcaption>Sultan · Before → after</figcaption>
+            </figure>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -4556,7 +4726,7 @@
         <div class="section-head center reveal">
           <span class="eyebrow">Results</span>
           <h2 class="display">I run the same system I sell.</h2>
-          <p>Own LinkedIn numbers first. Then client results.</p>
+          <p>Own LinkedIn and X first. Then every client result and screenshot that used to be on this page.</p>
         </div>
 
         <div class="proof-metric-strip" aria-label="Andrei LinkedIn metrics">
@@ -4566,9 +4736,9 @@
             <em>▲ 1,709% · 595,629 members</em>
           </div>
           <div class="proof-metric">
-            <strong>19K</strong>
-            <span>LinkedIn followers</span>
-            <em>Inbound channel</em>
+            <strong>798K</strong>
+            <span>Impressions · 28 days</span>
+            <em>▲ 814% vs prior</em>
           </div>
           <div class="proof-metric">
             <strong>434K</strong>
@@ -4583,7 +4753,7 @@
         </div>
 
         <div class="own-case">
-          <div class="own-case-label">My own case · LinkedIn</div>
+          <div class="own-case-label">My own case · LinkedIn · X</div>
           <div class="own-case-grid">
             <article class="own-channel">
               <figure>
@@ -4615,28 +4785,853 @@
                 </div>
               </div>
             </article>
+
+            <article class="own-channel">
+              <figure>
+                <img src="assets/images/proof-analytics/own-case-x-profile-35.jpg?v=20261222" alt="Andrei Lucian X profile — 5,668 followers, personal brand on X" loading="lazy">
+              </figure>
+              <div class="own-channel-copy">
+                <div class="channel">X</div>
+                <h3>Personal brand that compounds</h3>
+                <p>Daily reps. Same voice. The channel that built the authority before LinkedIn scaled inbound.</p>
+                <div class="stats">
+                  <span>5,668 followers</span>
+                  <span>35+ clients</span>
+                  <span>Daily system</span>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
 
         <div class="client-results reveal">
+        <div class="proof-group-head">
           <div class="own-case-label">Client results</div>
+          <h3 class="proof-group-title">The wins clients actually felt.</h3>
+          <p class="block-sub">Followers, engagements, inbound, and rebuilt profiles.</p>
+        </div>
           <div class="client-results-grid">
             <figure class="shot-card">
-              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Patanza.jpg" alt="Patanza LinkedIn profile before and after" loading="lazy">
+              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Patanza.jpg" alt="Patanza before after" loading="lazy" decoding="async">
+              <figcaption>Patanza · Before → after</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-li-spike.png" alt="Elena V. · 1,635 → 2,691 · LinkedIn engagements" loading="lazy" decoding="async">
+              <figcaption>Elena V. · 1,635 → 2,691 · LinkedIn engagements</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Mike.jpg" alt="Mike before after" loading="lazy" decoding="async">
+              <figcaption>Mike · Before → after</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-new-account-7k.png" alt="Marcus L. · 9 → 7K views · new account breakout" loading="lazy" decoding="async">
+              <figcaption>Marcus L. · 9 → 7K views · new account breakout</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-high-er.png" alt="Priya N. · 11.5% ER · 69.2K" loading="lazy" decoding="async">
+              <figcaption>Priya N. · 11.5% ER · 69.2K</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/msg-02.jpg" alt="Patanza message" loading="lazy" decoding="async">
               <figcaption>Patanza · 57 → 1,560 followers</figcaption>
             </figure>
+          </div>
+        </div>
+
+        <div class="proof-group reveal">
+        <div class="proof-group-head">
+          <div class="own-case-label">LinkedIn windows</div>
+          <h3 class="proof-group-title">Newest impression windows first.</h3>
+          <p class="block-sub">1.01M in 90 days, then the prior peaks.</p>
+        </div>
+          <div class="shot-grid shot-grid-3 proof-restore-grid ">
             <figure class="shot-card">
-              <img src="assets/images/client-stories/story-li-spike.png" alt="Elena V. LinkedIn engagements from 1,635 to 2,691" loading="lazy">
-              <figcaption>Elena V. · 1,635 → 2,691 LinkedIn engagements</figcaption>
+              <img src="assets/images/proof-analytics/li-dec09-impressions-90d.jpg?v=20261209" alt="Analytics — 1,011,976 impressions, +1,709% vs prior 90 days, 595,629 members reached" loading="lazy" decoding="async">
+              <figcaption>1.01M impressions · +1,709% · 90 days · 92% out-of-network</figcaption>
             </figure>
             <figure class="shot-card">
-              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Mike.jpg" alt="Mike LinkedIn profile before and after" loading="lazy">
-              <figcaption>Mike · profile rebuilt, last post 1 day ago</figcaption>
+              <img src="assets/images/proof-analytics/li-dec04-impressions-28d.jpg?v=20261204" alt="Analytics — 798,012 impressions, +814% vs prior 28 days, 502,404 members reached" loading="lazy" decoding="async">
+              <figcaption>798.0K impressions · +814% · 28 days · 95% out-of-network</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-dec04-impressions-14d.jpg?v=20261204" alt="Analytics — 612,004 impressions, +229% vs prior 14 days, 419,635 members reached" loading="lazy" decoding="async">
+              <figcaption>612.0K impressions · +229% · 14 days · 97% out-of-network</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-dec04-impressions-90d.jpg?v=20261204" alt="950,169 impressions · +1,522% · 90 days · prior window" loading="lazy" decoding="async">
+              <figcaption>950.2K · +1,522% · 90 days · prior window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-dec01-impressions-365d.jpg?v=20261201" alt="Analytics — 1,030,257 impressions, +577% vs prior 365 days, 545,462 members reached" loading="lazy" decoding="async">
+              <figcaption>1.03M impressions · +577% · 365 days · 86% out-of-network</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-dec01-impressions-7d.jpg?v=20261201" alt="Analytics — 480,728 impressions, +449% vs prior 7 days, 342,240 members reached" loading="lazy" decoding="async">
+              <figcaption>480.7K impressions · +449% · 7 days · 98% out-of-network</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-dec01-impressions-90d.jpg?v=20261201" alt="895,247 impressions · +1,421% · 90 days · prior window" loading="lazy" decoding="async">
+              <figcaption>895.2K · +1,421% · 90 days · prior window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-dec01-impressions-28d.jpg?v=20261201" alt="764,598 impressions · +991% · 28 days · prior window" loading="lazy" decoding="async">
+              <figcaption>764.6K · +991% · 28 days · prior window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-dec01-impressions-14d.jpg?v=20261201" alt="568,235 impressions · +189% · 14 days · prior window" loading="lazy" decoding="async">
+              <figcaption>568.2K · +189% · 14 days · prior window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov28b-impressions-90d.jpg?v=20261128b" alt="731,395 impressions · 90 days · prior window" loading="lazy" decoding="async">
+              <figcaption>731.4K · +1,180% · 90 days · prior window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov28b-impressions-28d.jpg?v=20261128b" alt="615,218 impressions · 28 days · prior window" loading="lazy" decoding="async">
+              <figcaption>615.2K · +846% · 28 days · prior window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov28b-impressions-14d.jpg?v=20261128b" alt="412,860 impressions · 14 days · prior window" loading="lazy" decoding="async">
+              <figcaption>412.9K · +104% · 14 days · prior window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov28b-impressions-7d.jpg?v=20261128b" alt="386,515 impressions · 7 days · prior window" loading="lazy" decoding="async">
+              <figcaption>386.5K · +1,369% · 7 days · prior window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov28-impressions-90d.jpg?v=20261128a" alt="701,597 impressions · 90 days" loading="lazy" decoding="async">
+              <figcaption>701.6K · +1,128% · 90 days · prior window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov28-impressions-28d.jpg?v=20261128a" alt="585,416 impressions · 28 days" loading="lazy" decoding="async">
+              <figcaption>585.4K · +800% · 28 days · prior window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov28-impressions-14d.jpg?v=20261128a" alt="383,060 impressions · 14 days" loading="lazy" decoding="async">
+              <figcaption>383.1K · +89% · 14 days · prior window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov28-impressions-7d.jpg?v=20261128a" alt="356,708 impressions · 7 days" loading="lazy" decoding="async">
+              <figcaption>356.7K · +1,255% · 7 days · prior window</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="proof-group reveal">
+        <div class="proof-group-head">
+          <div class="own-case-label">Breakout posts</div>
+          <h3 class="proof-group-title">LinkedIn posts that traveled.</h3>
+          <p class="block-sub">434K, 304K, 228K, and the rest of the ladder.</p>
+        </div>
+          <div class="shot-grid shot-grid-3 proof-restore-grid ">
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-dec01-post-434k-discovery.jpg?v=20261201b" alt="One post — 434,336 impressions, 99% out-of-network, 311,863 members reached" loading="lazy" decoding="async">
+              <figcaption>434.3K · one post · 99% out-of-network · 311.9K members</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov28b-post-304k.jpg?v=20261128c" alt="One post — 304,067 impressions in under 48 hours, 99% out-of-network, 215,447 members reached" loading="lazy" decoding="async">
+              <figcaption>304K · one post · under 48 hours · 99% out-of-network</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-228738.jpg?v=20261127f" alt="LinkedIn post — 228,738 impressions, 504 reactions, 41 comments, 5 reposts" loading="lazy" decoding="async">
+              <figcaption>228.7K · 504 reactions · 41 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-227209.jpg?v=20261127f" alt="LinkedIn post — 227,209 impressions, 503 reactions, 41 comments, 5 reposts" loading="lazy" decoding="async">
+              <figcaption>227.2K · 503 reactions · 41 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27b-post-227k.jpg?v=20261127e" alt="LinkedIn post — 227,076 impressions, 99% out-of-network, 160,426 members reached" loading="lazy" decoding="async">
+              <figcaption>227.1K · 99% out-of-network</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27-post-129k.png?v=20261127d" alt="LinkedIn post — 129,413 impressions, 98% out-of-network" loading="lazy" decoding="async">
+              <figcaption>129.4K · 98% out-of-network</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov28b-post-68670-discovery.jpg?v=20261128b" alt="Post — 68,670 impressions, 98% out-of-network, 48,974 members reached" loading="lazy" decoding="async">
+              <figcaption>68.7K · 98% out-of-network</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov28b-post-68670-engage.jpg?v=20261128b" alt="Post — 68,670 impressions, 179 reactions, 67 comments, 4 reposts" loading="lazy" decoding="async">
+              <figcaption>68.7K · 179 reactions · 67 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-53943.jpg?v=20261127f" alt="LinkedIn post — 53,943 impressions, 287 reactions, 113 comments, 16 reposts" loading="lazy" decoding="async">
+              <figcaption>53.9K · 287 reactions · 113 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov-post-51821.jpg" alt="LinkedIn post — 51,821 impressions, 279 reactions, 98 comments" loading="lazy" decoding="async">
+              <figcaption>51.8K · 279 reactions · 98 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-20132.jpg?v=20261127f" alt="LinkedIn post — 20,132 impressions, 113 reactions, 41 comments, 7 reposts" loading="lazy" decoding="async">
+              <figcaption>20.1K · 113 reactions · 41 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-19248.jpg?v=20261127f" alt="LinkedIn post — 19,248 impressions, 246 reactions, 43 comments, 10 reposts" loading="lazy" decoding="async">
+              <figcaption>19.2K · 246 reactions · 43 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-16655.jpg?v=20261127f" alt="LinkedIn post — 16,655 impressions, 162 reactions, 70 comments, 6 reposts" loading="lazy" decoding="async">
+              <figcaption>16.7K · 162 reactions · 70 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-15588.jpg?v=20261127f" alt="LinkedIn post — 15,588 impressions, 141 reactions, 192 comments, 9 reposts" loading="lazy" decoding="async">
+              <figcaption>15.6K · 141 reactions · 192 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-13708.jpg?v=20261127f" alt="LinkedIn post — 13,708 impressions, 175 reactions, 162 comments, 6 reposts" loading="lazy" decoding="async">
+              <figcaption>13.7K · 175 reactions · 162 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-12958.jpg?v=20261127f" alt="LinkedIn post — 12,958 impressions, 97 reactions, 52 comments, 2 reposts" loading="lazy" decoding="async">
+              <figcaption>13.0K · 97 reactions · 52 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-11098.jpg?v=20261127f" alt="LinkedIn post — 11,098 impressions, 166 reactions, 149 comments, 9 reposts" loading="lazy" decoding="async">
+              <figcaption>11.1K · 166 reactions · 149 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-10853.jpg?v=20261127f" alt="LinkedIn post — 10,853 impressions, 127 reactions, 132 comments, 4 reposts" loading="lazy" decoding="async">
+              <figcaption>10.9K · 127 reactions · 132 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-9911.jpg?v=20261127f" alt="LinkedIn post — 9,911 impressions, 108 reactions, 81 comments, 4 reposts" loading="lazy" decoding="async">
+              <figcaption>9.9K · 108 reactions · 81 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-4507.jpg?v=20261127f" alt="LinkedIn post — 4,507 impressions, 208 reactions, 71 comments, 7 reposts" loading="lazy" decoding="async">
+              <figcaption>4.5K · 208 reactions · 71 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27c-post-68739.jpg?v=20261127f" alt="68,739 impressions · 179 reactions · 68 comments" loading="lazy" decoding="async">
+              <figcaption>68.7K · 179 reactions · 68 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov-post-19619.jpg" alt="LinkedIn post — 19,619 impressions" loading="lazy" decoding="async">
+              <figcaption>19.6K impressions · 109 reactions</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov-post-16947.jpg" alt="LinkedIn post — 16,947 impressions" loading="lazy" decoding="async">
+              <figcaption>16.9K impressions · 223 reactions</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27b-post-227k-engage.jpg?v=20261127e" alt="LinkedIn post · 227,209 impressions · 503 reactions" loading="lazy" decoding="async">
+              <figcaption>Post · 503 reactions · 227.2K impressions · 41 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-nov27-post-68k.jpg?v=20261127b" alt="LinkedIn post · 68,670 impressions" loading="lazy" decoding="async">
+              <figcaption>Post · 68.7K · 98% out-of-network</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-oct-posts-reach-a.jpg" alt="Post reach A" loading="lazy" decoding="async">
+              <figcaption>Post reach A · Breakout stack</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-oct-posts-reach-b.jpg" alt="Post reach B" loading="lazy" decoding="async">
+              <figcaption>Post reach B · Breakout stack</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="proof-group reveal">
+        <div class="proof-group-head">
+          <div class="own-case-label">LinkedIn receipts</div>
+          <h3 class="proof-group-title">Biggest analytics screenshots.</h3>
+          <p class="block-sub">365-day, 90-day, 28-day, 14-day, and 7-day windows.</p>
+        </div>
+          <div class="shot-grid shot-grid-3 proof-restore-grid ">
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-receipt-509k-365d.jpg?v=20261112c" alt="509K impressions · +51% · 365 days" loading="lazy" decoding="async">
+              <figcaption>509K impressions · +51% · 365 days</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-receipt-444k-365d.jpg?v=20261112c" alt="444.4K impressions · +208% · 365 days" loading="lazy" decoding="async">
+              <figcaption>444.4K impressions · +208% · 365 days</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-receipt-312k-90d.jpg?v=20261112c" alt="312.7K impressions · +479% · 90 days" loading="lazy" decoding="async">
+              <figcaption>312.7K impressions · +479% · 90 days</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-receipt-287k-14d.jpg?v=20261112c" alt="287.6K impressions · +1,150% · 14 days" loading="lazy" decoding="async">
+              <figcaption>287.6K impressions · +1,150% · 14 days</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-receipt-231k-28d.jpg?v=20261112c" alt="231.6K impressions · +287% · 28 days" loading="lazy" decoding="async">
+              <figcaption>231.6K impressions · +287% · 28 days</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-receipt-206k-14d.jpg?v=20261112c" alt="206.9K impressions · +740% · 14 days" loading="lazy" decoding="async">
+              <figcaption>206.9K impressions · +740% · 14 days</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-receipt-167k-7d.jpg?v=20261112c" alt="167.9K impressions · +330% · 7 days" loading="lazy" decoding="async">
+              <figcaption>167.9K impressions · +330% · 7 days</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-receipt-145k-365d.jpg?v=20261112c" alt="145.9K impressions · +2,008% · 365 days" loading="lazy" decoding="async">
+              <figcaption>145.9K impressions · +2,008% · 365 days</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-receipt-125k-90d.jpg?v=20261112c" alt="125.7K impressions · +281% · 90 days" loading="lazy" decoding="async">
+              <figcaption>125.7K impressions · +281% · 90 days</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-receipt-87k-90d.jpg?v=20261112c" alt="87.3K impressions · +375% · 90 days" loading="lazy" decoding="async">
+              <figcaption>87.3K impressions · +375% · 90 days</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="proof-group reveal">
+        <div class="proof-group-head">
+          <div class="own-case-label">LinkedIn engagement</div>
+          <h3 class="proof-group-title">Reactions, comments, and reposts.</h3>
+          <p class="block-sub">The posts that pulled conversation, not just reach.</p>
+        </div>
+          <div class="shot-grid shot-grid-3 proof-restore-grid ">
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-engage-352-225.jpg?v=20261112e" alt="352 reactions · 225 comments · 4 reposts" loading="lazy" decoding="async">
+              <figcaption>352 reactions · 225 comments · 4 reposts</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-engage-287-103.jpg?v=20261112e" alt="287 reactions · 103 comments · 13 reposts" loading="lazy" decoding="async">
+              <figcaption>287 reactions · 103 comments · 13 reposts</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-engage-239-43.jpg?v=20261112e" alt="239 reactions · 43 comments · 9 reposts" loading="lazy" decoding="async">
+              <figcaption>239 reactions · 43 comments · 9 reposts</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-engage-205-69.jpg?v=20261112e" alt="205 reactions · 69 comments · 4 reposts" loading="lazy" decoding="async">
+              <figcaption>205 reactions · 69 comments · 4 reposts</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-engage-174-162.jpg?v=20261112e" alt="174 reactions · 162 comments · 6 reposts" loading="lazy" decoding="async">
+              <figcaption>174 reactions · 162 comments · 6 reposts</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-engage-157-70.jpg?v=20261112e" alt="157 reactions · 70 comments · 4 reposts" loading="lazy" decoding="async">
+              <figcaption>157 reactions · 70 comments · 4 reposts</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-engage-145-192.jpg?v=20261112e" alt="145 reactions · 192 comments · 9 reposts" loading="lazy" decoding="async">
+              <figcaption>145 reactions · 192 comments · 9 reposts</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-engage-112-30.jpg?v=20261112e" alt="112 reactions · 30 comments · 4 reposts" loading="lazy" decoding="async">
+              <figcaption>112 reactions · 30 comments · 4 reposts</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/li-engage-108-81.jpg?v=20261112e" alt="108 reactions · 81 comments · 4 reposts" loading="lazy" decoding="async">
+              <figcaption>108 reactions · 81 comments · 4 reposts</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="proof-group reveal">
+        <div class="proof-group-head">
+          <div class="own-case-label">X results</div>
+          <h3 class="proof-group-title">Impressions, followers, and engagement on X.</h3>
+          <p class="block-sub">Own-brand receipts plus client breakouts.</p>
+        </div>
+          <div class="shot-grid shot-grid-3 proof-restore-grid ">
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-receipt-53m.jpg?v=20261112c" alt="53.3M impressions · +626%" loading="lazy" decoding="async">
+              <figcaption>53.3M impressions · +626%</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-receipt-6m.jpg?v=20261112c" alt="6M impressions · +363% · 3M" loading="lazy" decoding="async">
+              <figcaption>6M impressions · +363% · 3M</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-receipt-5m.jpg?v=20261112c" alt="5M impressions · +214% · 3M" loading="lazy" decoding="async">
+              <figcaption>5M impressions · +214% · 3M</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-receipt-2m8.jpg?v=20261112c" alt="2.8M impressions · Cold start window" loading="lazy" decoding="async">
+              <figcaption>2.8M impressions · Cold start window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-receipt-2m3-183k.jpg?v=20261112c" alt="2.3M impressions · 183.9K followers window" loading="lazy" decoding="async">
+              <figcaption>2.3M impressions · 183.9K followers window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-receipt-2m3-1k1.jpg?v=20261112c" alt="2.3M impressions · +212% · 1.1K base" loading="lazy" decoding="async">
+              <figcaption>2.3M impressions · +212% · 1.1K base</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-receipt-825k.jpg?v=20261112c" alt="825.5K impressions · +60%" loading="lazy" decoding="async">
+              <figcaption>825.5K impressions · +60%</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-receipt-327k.jpg?v=20261112c" alt="327.2K impressions · +45%" loading="lazy" decoding="async">
+              <figcaption>327.2K impressions · +45%</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-receipt-284k.jpg?v=20261112c" alt="284.8K impressions · Breakout window" loading="lazy" decoding="async">
+              <figcaption>284.8K impressions · Breakout window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-engage-11k4.jpg?v=20261112f" alt="11.4K views · 349 likes · 141 replies" loading="lazy" decoding="async">
+              <figcaption>11.4K views · 349 likes · 141 replies</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-engage-11k2.jpg?v=20261112f" alt="11.2K views · 312 likes · 258 replies" loading="lazy" decoding="async">
+              <figcaption>11.2K views · 312 likes · 258 replies</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-engage-5957.jpg?v=20261112f" alt="5,957 views · 139 likes · 77 replies" loading="lazy" decoding="async">
+              <figcaption>5,957 views · 139 likes · 77 replies</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-engage-5410.jpg?v=20261112f" alt="5,410 views · 170 likes · 152 replies" loading="lazy" decoding="async">
+              <figcaption>5,410 views · 170 likes · 152 replies</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-engage-2061.jpg?v=20261112f" alt="2,061 views · 78 likes · 48 replies" loading="lazy" decoding="async">
+              <figcaption>2,061 views · 78 likes · 48 replies</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-engage-1985.jpg?v=20261112f" alt="1,985 views · 66 likes · 38 replies" loading="lazy" decoding="async">
+              <figcaption>1,985 views · 66 likes · 38 replies</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-engage-1573.jpg?v=20261112f" alt="1,573 views · 81 likes · 66 replies" loading="lazy" decoding="async">
+              <figcaption>1,573 views · 81 likes · 66 replies</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-engage-1407.jpg?v=20261112f" alt="1,407 views · 65 likes · 33 replies" loading="lazy" decoding="async">
+              <figcaption>1,407 views · 65 likes · 33 replies</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-engage-1170.jpg?v=20261112f" alt="1,170 views · 60 likes · 41 replies" loading="lazy" decoding="async">
+              <figcaption>1,170 views · 60 likes · 41 replies</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/x-engage-1003.jpg?v=20261112f" alt="1,003 views · 52 likes · 32 replies" loading="lazy" decoding="async">
+              <figcaption>1,003 views · 52 likes · 32 replies</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="proof-group reveal">
+        <div class="proof-group-head">
+          <div class="own-case-label">Client stories</div>
+          <h3 class="proof-group-title">Named client outcomes and growth screenshots.</h3>
+          <p class="block-sub">LinkedIn revivals, X climbs, newsletters, and reply engines.</p>
+        </div>
+          <div class="shot-grid shot-grid-3 proof-restore-grid ">
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-li-90day.png" alt="58.5K impressions · under 90 days" loading="lazy" decoding="async">
+              <figcaption>58.5K impressions · &lt;90 days</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-li-ladder.png" alt="243 → 1,042 engagements" loading="lazy" decoding="async">
+              <figcaption>243 → 1,042 engagements</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-li-spike.png" alt="Elena V. · 1,635 → 2,691 · LinkedIn engagements" loading="lazy" decoding="async">
+              <figcaption>Elena V. · 1,635 → 2,691 · LinkedIn engagements</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-2k-1m.png" alt="483.8K → 1M impressions" loading="lazy" decoding="async">
+              <figcaption>483.8K → 1M impressions</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-67-to-2k8.png" alt="67 → 2.8K followers · 1.1M impressions" loading="lazy" decoding="async">
+              <figcaption>67 → 2.8K followers · 1.1M impressions</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-spike.png" alt="170 views → 345.1K impressions" loading="lazy" decoding="async">
+              <figcaption>170 views → 345.1K impressions</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-engagement-breakout.png" alt="~100 views → 1.6K · breakout" loading="lazy" decoding="async">
+              <figcaption>~100 views → 1.6K · breakout</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-new-account-7k.png" alt="Marcus L. · 9 → 7K views · new account breakout" loading="lazy" decoding="async">
+              <figcaption>Marcus L. · 9 → 7K views · new account breakout</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-high-er.png" alt="Priya N. · 11.5% ER · 69.2K" loading="lazy" decoding="async">
+              <figcaption>Priya N. · 11.5% ER · 69.2K</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-flatline-spike.png" alt="Theo B. · ~800 / day" loading="lazy" decoding="async">
+              <figcaption>Theo B. · ~800 / day · Flatline → spike</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-just-try.png" alt="Clara S. · 1,261 → 1,490" loading="lazy" decoding="async">
+              <figcaption>Clara S. · 1,261 → 1,490 · 100.4K · 11% ER</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-22h-200.png" alt="Owen L. · 100 → 200" loading="lazy" decoding="async">
+              <figcaption>Owen L. · 100 → 200 · 22 hours</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-iris-breakout.png" alt="Iris W. · 1,261 → 1.9K" loading="lazy" decoding="async">
+              <figcaption>Iris W. · 1,261 → 1.9K · Breakout window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-iris-followers.png" alt="Iris W. · 1.5K → 1.9K" loading="lazy" decoding="async">
+              <figcaption>Iris W. · 1.5K → 1.9K · Follower climb</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-120-to-377.png" alt="Samir D. · 120 → 377" loading="lazy" decoding="async">
+              <figcaption>Samir D. · 120 → 377 · 174.6K impressions</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-307-to-887.png" alt="Julian C. · 307 → 887" loading="lazy" decoding="async">
+              <figcaption>Julian C. · 307 → 887 · Follower climb</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-307-viral-9k.png" alt="Hannah F. · 9.7K views" loading="lazy" decoding="async">
+              <figcaption>Hannah F. · 9.7K views · 307 followers · viral</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-100-200-500.png" alt="Leo G. · 100 → 500" loading="lazy" decoding="async">
+              <figcaption>Leo G. · 100 → 500 · Milestone ladder</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-reply-ladder.png" alt="Chris E. · 110 → 390 replies" loading="lazy" decoding="async">
+              <figcaption>Chris E. · 110 → 390 replies · Reply engine</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-ladder.png" alt="Noah R. · 173 → 1.2K views" loading="lazy" decoding="async">
+              <figcaption>Noah R. · 173 → 1.2K views · Post ladder</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-newsletter-offer.png" alt="Maya T. · 1,140 subscribers" loading="lazy" decoding="async">
+              <figcaption>Maya T. · 1,140 subscribers · Newsletter + offer</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-li-dead-01.png" alt="LinkedIn revival · Engagements" loading="lazy" decoding="async">
+              <figcaption>LinkedIn revival · Engagements · 1,635 → 2,691</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-li-dead-02.png" alt="LinkedIn revival · Reach" loading="lazy" decoding="async">
+              <figcaption>LinkedIn revival · Reach · Dead → live</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-li-dead-03.png" alt="LinkedIn revival · Comments" loading="lazy" decoding="async">
+              <figcaption>LinkedIn revival · Comments · Comments that travel</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-02.jpg" alt="3.3M impressions" loading="lazy" decoding="async">
+              <figcaption>3.3M impressions · 182.7K engagements</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-04.jpg" alt="906.2K impressions" loading="lazy" decoding="async">
+              <figcaption>906.2K impressions · 1.8K followers</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-03.jpg" alt="342.6K · 26 days" loading="lazy" decoding="async">
+              <figcaption>342.6K · 26 days · +61% impressions</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-10.png" alt="345.1K · 10.5% ER" loading="lazy" decoding="async">
+              <figcaption>345.1K · 10.5% ER · +791%</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-12.png" alt="~700 follows / day" loading="lazy" decoding="async">
+              <figcaption>~700 follows / day · Hockey-stick spike</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-13.png" alt="226.3K · 11.3% ER" loading="lazy" decoding="async">
+              <figcaption>226.3K · 11.3% ER · +588%</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-14.png" alt="268.8K · 11.1% ER" loading="lazy" decoding="async">
+              <figcaption>268.8K · 11.1% ER · +717%</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-08.jpg" alt="69.2K · 11.5% ER" loading="lazy" decoding="async">
+              <figcaption>69.2K · 11.5% ER · 8K engagements</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-15.jpg" alt="100.4K · 27K views" loading="lazy" decoding="async">
+              <figcaption>100.4K · 27K views · Just try</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-11.jpg" alt="9.3K views" loading="lazy" decoding="async">
+              <figcaption>9.3K views · 268 comments</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-09.png" alt="9 → 1,083 followers" loading="lazy" decoding="async">
+              <figcaption>9 → 1,083 followers · Before / after</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-16.jpg" alt="120 → 377" loading="lazy" decoding="async">
+              <figcaption>120 → 377 · 174.6K impressions</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-21.jpg" alt="466 · 217.4K" loading="lazy" decoding="async">
+              <figcaption>466 · 217.4K · Track record</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-22.jpg" alt="0 → 770" loading="lazy" decoding="async">
+              <figcaption>0 → 770 · 553.5K · 90 days</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-17.jpg" alt="300 · 165.2K" loading="lazy" decoding="async">
+              <figcaption>300 · 165.2K · 9.7K viral</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-07.jpg" alt="Hit 300" loading="lazy" decoding="async">
+              <figcaption>Hit 300 · 150 replies</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-18.jpg" alt="Hit 200 · 140.7K" loading="lazy" decoding="async">
+              <figcaption>Hit 200 · 140.7K · Trust the process</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-19.jpg" alt="Hit 200 today" loading="lazy" decoding="async">
+              <figcaption>Hit 200 today · Writing + comments + DMs</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-20.jpg" alt="1,889 followers" loading="lazy" decoding="async">
+              <figcaption>1,889 followers · Near-2K checkpoint</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-05.jpg" alt="1,872 → 1,900" loading="lazy" decoding="async">
+              <figcaption>1,872 → 1,900 · Keep writing</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-06.jpg" alt="208 replies · 7K" loading="lazy" decoding="async">
+              <figcaption>208 replies · 7K · Personal brand hook</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-x-new-01.jpg" alt="Consistency · 1.6K" loading="lazy" decoding="async">
+              <figcaption>Consistency · 1.6K · Six months minimum</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-01.png" alt="Growth receipt" loading="lazy" decoding="async">
+              <figcaption>Growth receipt · X rebuild</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-02.png" alt="Analytics spike" loading="lazy" decoding="async">
+              <figcaption>Analytics spike · Engagement window</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-03.png" alt="Reach diagram" loading="lazy" decoding="async">
+              <figcaption>Reach diagram · Out-of-network</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-04.png" alt="System week" loading="lazy" decoding="async">
+              <figcaption>System week · Volume up</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-05.png" alt="1K+ checkpoint" loading="lazy" decoding="async">
+              <figcaption>1K+ checkpoint · Milestones</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-06.png" alt="Compounding window" loading="lazy" decoding="async">
+              <figcaption>Compounding window · Consistency</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-07.png" alt="Scale proof" loading="lazy" decoding="async">
+              <figcaption>Scale proof · Reach + replies</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-08.png" alt="Breakout window" loading="lazy" decoding="async">
+              <figcaption>Breakout window · Posts that travel</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-10.png" alt="Reply engine" loading="lazy" decoding="async">
+              <figcaption>Reply engine · 110 → 390</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-12.png" alt="Follower climb" loading="lazy" decoding="async">
+              <figcaption>Follower climb · Flatline flipped</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-13.png" alt="Impression ladder" loading="lazy" decoding="async">
+              <figcaption>Impression ladder · Windows stacking</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-15.png" alt="Engagement density" loading="lazy" decoding="async">
+              <figcaption>Engagement density · Comments + bookmarks</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-16.png" alt="Early account lift" loading="lazy" decoding="async">
+              <figcaption>Early account lift · Small base</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-17.png" alt="Distribution proof" loading="lazy" decoding="async">
+              <figcaption>Distribution proof · Beyond followers</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-18.png" alt="Owned audience" loading="lazy" decoding="async">
+              <figcaption>Owned audience · Social → list</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-19.png" alt="Profile visit spike" loading="lazy" decoding="async">
+              <figcaption>Profile visit spike · Inbound</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-20.png" alt="Authority window" loading="lazy" decoding="async">
+              <figcaption>Authority window · Reach + trust</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-21.png" alt="Offer traffic" loading="lazy" decoding="async">
+              <figcaption>Offer traffic · Visits → sales</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/client-stories/story-22.png" alt="Growth collage" loading="lazy" decoding="async">
+              <figcaption>Growth collage · Multi-window</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="proof-group reveal">
+        <div class="proof-group-head">
+          <div class="own-case-label">More analytics</div>
+          <h3 class="proof-group-title">Additional analytics screenshots.</h3>
+          <p class="block-sub">Impressions, discovery, compounding, and authority windows.</p>
+        </div>
+          <div class="shot-grid shot-grid-3 proof-restore-grid ">
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/analytics-01.jpg" alt="Analytics 01" loading="lazy" decoding="async">
+              <figcaption>Analytics 01 · Impressions</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/analytics-02.jpg" alt="Analytics 02" loading="lazy" decoding="async">
+              <figcaption>Analytics 02 · Engagement</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/analytics-03.jpg" alt="Analytics 03" loading="lazy" decoding="async">
+              <figcaption>Analytics 03 · Discovery</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/analytics-04.jpg" alt="Analytics 04" loading="lazy" decoding="async">
+              <figcaption>Analytics 04 · Profile + posts</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/analytics-05.jpg" alt="Analytics 05" loading="lazy" decoding="async">
+              <figcaption>Analytics 05 · Compounding</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/analytics-06.jpg" alt="Analytics 06" loading="lazy" decoding="async">
+              <figcaption>Analytics 06 · Breakout</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/analytics-07.jpg" alt="Analytics 07" loading="lazy" decoding="async">
+              <figcaption>Analytics 07 · Follower climb</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/analytics-08.jpg" alt="Analytics 08" loading="lazy" decoding="async">
+              <figcaption>Analytics 08 · Reply density</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-analytics/analytics-09.jpg" alt="Analytics 09" loading="lazy" decoding="async">
+              <figcaption>Analytics 09 · Authority</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="proof-group reveal">
+        <div class="proof-group-head">
+          <div class="own-case-label">Redacted X results</div>
+          <h3 class="proof-group-title">Client X results with identity blurred.</h3>
+          <p class="block-sub">Same proof, private names.</p>
+        </div>
+          <div class="shot-grid shot-grid-3 proof-restore-grid ">
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-01.png" alt="X result · redacted 01" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 01 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-02.png" alt="X result · redacted 02" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 02 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-03.png" alt="X result · redacted 03" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 03 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-04.png" alt="X result · redacted 04" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 04 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-05.png" alt="X result · redacted 05" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 05 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-06.png" alt="X result · redacted 06" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 06 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-07.png" alt="X result · redacted 07" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 07 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-08.png" alt="X result · redacted 08" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 08 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-09.png" alt="X result · redacted 09" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 09 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-10.png" alt="X result · redacted 10" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 10 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-11.png" alt="X result · redacted 11" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 11 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-12.png" alt="X result · redacted 12" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 12 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-13.png" alt="X result · redacted 13" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 13 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-14.png" alt="X result · redacted 14" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 14 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-15.png" alt="X result · redacted 15" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 15 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-16.png" alt="X result · redacted 16" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 16 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-17.png" alt="X result · redacted 17" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 17 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-18.png" alt="X result · redacted 18" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 18 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-19.png" alt="X result · redacted 19" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 19 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-20.png" alt="X result · redacted 20" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 20 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-21.png" alt="X result · redacted 21" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 21 · Identity blurred</figcaption>
+            </figure>
+            <figure class="shot-card">
+              <img src="assets/images/proof-anon/x-results/anon-22.png" alt="X result · redacted 22" loading="lazy" decoding="async">
+              <figcaption>X result · redacted 22 · Identity blurred</figcaption>
             </figure>
           </div>
         </div>
       </div>
     </section>
+
 
     <!-- FAQ -->
     <section id="faq">
