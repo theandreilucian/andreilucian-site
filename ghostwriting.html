@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Andrei Lucian</title>
-  <meta name="description" content="Andrei Lucian — X + LinkedIn ghostwriting for founders. Your voice. Inbound without living on the feed. DM GHOST.">
+  <title>LinkedIn that sells you in 90 days · Andrei Lucian</title>
+  <meta name="description" content="Done-for-you LinkedIn for B2B founders. You talk, I write. Ghostwriting, 1:1 coaching, and a 90-minute Power Session.">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta name="theme-color" content="#070708">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Andrei Lucian">
-  <meta property="og:description" content="X + LinkedIn ghostwriting for founders. A brand that books you calls. DM GHOST.">
+  <meta property="og:description" content="LinkedIn that sells you in 90 days. Done-for-you for B2B founders. You talk, I write.">
   <meta property="og:url" content="https://andreilucian.com/ghostwriting">
   <meta property="og:image" content="https://andreilucian.com/assets/images/andrei-hero-headshot.jpg">
   <meta property="og:image:width" content="958">
@@ -18,14 +18,14 @@
   <meta property="og:image:alt" content="Andrei Lucian">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Andrei Lucian">
-  <meta name="twitter:description" content="X + LinkedIn ghostwriting for founders. DM GHOST.">
+  <meta name="twitter:description" content="LinkedIn that sells you in 90 days. Done-for-you for B2B founders.">
   <meta name="twitter:image" content="https://andreilucian.com/assets/images/andrei-hero-headshot.jpg">
   <link rel="canonical" href="https://andreilucian.com/ghostwriting">
   <link rel="icon" type="image/png" href="assets/images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/ghostwriting-premium.css?v=20261109final">
+  <link rel="stylesheet" href="assets/css/ghostwriting-premium.css?v=20261222flow">
   <style>
     :root {
       --bg: #040405;
@@ -201,7 +201,7 @@
       font-size: clamp(40px, 6vw, 68px);
       margin-bottom: 20px;
       letter-spacing: -0.04em;
-      max-width: 9.2em;
+      max-width: 14em;
       line-height: 1.05;
     }
     .hero h1.hero-hook {
@@ -4023,6 +4023,80 @@
     @media (max-width: 719px) {
       #program .ticks { grid-template-columns: repeat(2, 1fr); }
     }
+
+    /* Tight conversion flow — no giant gaps */
+    .hero {
+      padding: 36px 0 20px !important;
+      min-height: 0 !important;
+      justify-content: flex-start !important;
+    }
+    .hero h1.hero-hook {
+      max-width: 14em;
+      margin-bottom: 12px;
+      font-size: clamp(40px, 5.2vw, 62px) !important;
+    }
+    .hero-subline {
+      margin: 0 0 18px;
+      max-width: 22em;
+    }
+    .hero-copy .hero-proof-row { margin: 0 0 16px; }
+    .hero-lanes { margin: 0 0 10px; }
+    section { padding: 48px 0 !important; }
+    .section-head { margin-bottom: 24px !important; }
+    #videos { padding-top: 28px !important; }
+    #program, #included, #process { padding-top: 36px !important; padding-bottom: 36px !important; }
+    #included { padding-top: 20px !important; }
+    #process { padding-top: 20px !important; }
+    .process-overview { margin-bottom: 28px !important; }
+    .proof-metric-strip { margin: 0 0 20px; }
+    .client-results { margin-top: 28px; }
+    .client-results-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .client-results-grid .shot-card img {
+      width: 100%;
+      height: auto;
+      max-height: 320px;
+      min-height: 0;
+      object-fit: contain;
+      object-position: top;
+    }
+    .own-case { margin: 0 0 20px !important; }
+    #results .own-channel img {
+      max-height: 280px;
+      object-fit: contain;
+      object-position: top;
+      background: #0b0c10;
+    }
+    .dm-lanes { margin-top: 16px; }
+    .client-results-grid .shot-card figcaption {
+      padding: 10px 12px 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .final { padding: 40px 0 28px !important; }
+    @media (max-width: 900px) {
+      .hero { padding: 18px 0 12px !important; }
+      .hero h1.hero-hook { font-size: clamp(34px, 8vw, 44px) !important; max-width: 12em; }
+      section { padding: 32px 0 !important; }
+      #videos { padding-top: 16px !important; }
+      .client-results-grid { grid-template-columns: 1fr; }
+      .hero-subline { max-width: none; }
+      .hero-copy .hero-proof-row,
+      .hero-proof-row {
+        grid-template-columns: repeat(3, 1fr) !important;
+        max-width: none !important;
+      }
+      .hero-proof-chip { padding: 10px 8px !important; }
+      .hero-proof-chip strong { font-size: 18px; }
+      .hero-proof-chip span { font-size: 10px; }
+    }
+    @media (max-width: 560px) {
+      section { padding: 28px 0 !important; }
+      .hero { padding: 14px 0 8px !important; }
+    }
   </style>
 </head>
 <body>
@@ -4030,9 +4104,10 @@
     <div class="wrap nav-inner">
       <a class="brand" href="#top">Andrei Lucian</a>
       <nav class="nav-links" aria-label="Primary">
-        <a class="hide-sm" href="#pricing">Offer</a>
-        <a class="hide-sm" href="#process">How it works</a>
-        <a class="hide-sm" href="#proof">Proof</a>
+        <a class="hide-sm" href="#videos">Voices</a>
+        <a class="hide-sm" href="#pricing">Offers</a>
+        <a class="hide-sm" href="#program">Program</a>
+        <a class="hide-sm" href="#results">Results</a>
         <a class="hide-sm" href="#faq">FAQ</a>
         <a class="nav-cta" href="#contact">DM "GHOST"</a>
       </nav>
@@ -4044,13 +4119,11 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <div class="hero-niche">X + LinkedIn · for founders</div>
           <h1 class="hero-hook">
-            <span class="hook-line">Positioning, posts &amp; pipeline</span>
-            <span class="hook-accent-block">that sell you in 90 days.</span>
+            <span class="hook-line">LinkedIn that sells you</span>
+            <span class="hook-accent-block">in 90 days.</span>
           </h1>
-          <p class="hero-subline">LinkedIn ghostwriting &amp; content strategy for B2B founders. You talk, I write, you approve.</p>
-          <p class="hero-lead">Your voice. Quiet process. Inbound that shows up.</p>
+          <p class="hero-subline">Done-for-you for B2B founders. You talk, I write.</p>
           <div class="hero-proof-row" aria-label="Quick proof">
             <div class="hero-proof-chip">
               <strong>1.01M</strong>
@@ -4090,404 +4163,13 @@
       </div>
     </section>
 
-    <!-- OFFERS · transplanted from PR #3 -->
-    <section id="pricing">
-      <div class="wrap pricing-wrap">
-        <div class="section-head center reveal">
-          <span class="eyebrow">Offers</span>
-          <h2 class="display">I write. Or I <span class="mark">direct.</span></h2>
-          <p>Pick done-for-you ghostwriting or 1:1 coaching. Fit first, then details in DM.</p>
-        </div>
-        <div class="offers-grid reveal">
-          <article class="card price-main offer-card">
-            <p class="eyebrow">Done-for-you</p>
-            <h3 class="offer-title">Ghostwriting</h3>
-            <p class="offer-line">The 90-Day Founder Inbound Program. You talk, I write, you approve.</p>
-            <p class="price">Starts at €1,000 for month 1</p>
-            <p class="fine price-note">Full details in DM.</p>
-            <ul class="check-list">
-              <li>Voice interview + voice sheet</li>
-              <li>Positioning around one buyer and one promise</li>
-              <li>Profile rebuild (headline, banner, About, Featured)</li>
-              <li>~3 posts a week in your voice</li>
-              <li>You approve every post, I publish</li>
-              <li>DM and follow-up steps</li>
-              <li>Monthly review</li>
-            </ul>
-            <p class="guarantee">You pay one month at a time, upfront. After month 1, you can stop and you owe nothing more.</p>
-            <a class="btn btn-primary btn-block" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "GHOST"</a>
-          </article>
-          <article class="card price-main offer-card">
-            <p class="eyebrow">1:1 coaching</p>
-            <h3 class="offer-title">You write. I direct.</h3>
-            <p class="offer-line">1:1 LinkedIn coaching. 2 calls a month. Personal strategy and feedback on every post you send me.</p>
-            <p class="price">Details in DM.</p>
-            <ul class="check-list">
-              <li>2 calls a month</li>
-              <li>Personal strategy</li>
-              <li>Profile rebuild</li>
-              <li>Content system</li>
-              <li>DM pipeline</li>
-              <li>Feedback on your posts</li>
-              <li>No community</li>
-            </ul>
-            <p class="guarantee">You pay one month at a time, upfront. After month 1, you can stop and you owe nothing more.</p>
-            <a class="btn btn-primary btn-block" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "COACH"</a>
-          </article>
-        </div>
-        <p class="x-line">I also do X. Want both? Ask in the same DM.</p>
-        <article class="card power-card offer-card offer-card-sm reveal">
-          <h3 class="power-title">Not ready? 1:1 LinkedIn Power Session · 90 minutes · €200</h3>
-          <p>Profile, positioning and a 30-day content plan. Paid in advance.</p>
-          <p class="power-cta"><a class="btn btn-ghost" href="https://calendly.com/andrei-andreilucian/linkedin-1-1-coaching-discovery-call" target="_blank" rel="noopener">Book your session</a></p>
-        </article>
-      </div>
-    </section>
-
-    <!-- 90-DAY PROGRAM · transplanted from PR #3 -->
-    <section id="program">
-      <div class="wrap">
-        <div class="section-head center reveal">
-          <span class="eyebrow">Program</span>
-          <h2 class="display">The 90-Day Founder <span class="mark">Inbound Program</span></h2>
-          <p>Three months, twelve weeks. Here is what I deliver, week by week.</p>
-        </div>
-
-        <div class="timeline reveal" aria-label="12-week timeline">
-          <div class="month-ticks">
-            <h3>Month 1</h3>
-            <div class="ticks">
-              <div class="tick"><span class="n">1</span><span class="m">Voice interview done</span></div>
-              <div class="tick"><span class="n">2</span><span class="m">Profile rebuilt</span></div>
-              <div class="tick"><span class="n">3</span><span class="m">Content bank and voice sheet ready</span></div>
-              <div class="tick"><span class="n">4</span><span class="m">First posts approved</span></div>
-            </div>
-          </div>
-          <div class="month-ticks">
-            <h3>Month 2</h3>
-            <div class="ticks">
-              <div class="tick"><span class="n">5</span><span class="m">Posts running every week</span></div>
-              <div class="tick"><span class="n">6</span></div>
-              <div class="tick"><span class="n">7</span></div>
-              <div class="tick"><span class="n">8</span><span class="m">Monthly review</span></div>
-            </div>
-          </div>
-          <div class="month-ticks">
-            <h3>Month 3</h3>
-            <div class="ticks">
-              <div class="tick"><span class="n">9</span><span class="m">DM and follow-up steps delivered</span></div>
-              <div class="tick"><span class="n">10</span></div>
-              <div class="tick"><span class="n">11</span></div>
-              <div class="tick"><span class="n">12</span><span class="m">90-day report and next plan</span></div>
-            </div>
-          </div>
-        </div>
-
-        <ul class="milestones reveal">
-          <li>Voice interview done</li>
-          <li>Profile rebuilt</li>
-          <li>Content bank and voice sheet ready</li>
-          <li>First posts approved</li>
-          <li>Posts running every week</li>
-          <li>Monthly review</li>
-          <li>DM and follow-up steps delivered</li>
-          <li>90-day report and next plan</li>
-        </ul>
-
-        <div class="month-grid reveal">
-          <article class="card month-card">
-            <p class="kicker">01 · Weeks 1 to 4 · Foundation</p>
-            <h3>Foundation</h3>
-            <ul>
-              <li>Recorded voice interview.</li>
-              <li>Positioning around one buyer and one promise.</li>
-              <li>Profile rebuild: headline, banner, About, Featured.</li>
-              <li>Content bank and voice sheet.</li>
-              <li>First posts written and approved.</li>
-            </ul>
-            <p class="by-week">By week 4: your profile is rebuilt and your first posts are approved.</p>
-          </article>
-          <article class="card month-card">
-            <p class="kicker">02 · Weeks 5 to 8 · Momentum</p>
-            <h3>Momentum</h3>
-            <ul>
-              <li>About 3 posts a week in your voice, approved by you and published by me.</li>
-              <li>A list of buyers worth engaging with.</li>
-              <li>Mid-month review of impressions, profile views and DMs.</li>
-            </ul>
-            <p class="by-week">By week 8: your posts are running every week and we have reviewed the first numbers together.</p>
-          </article>
-          <article class="card month-card">
-            <p class="kicker">03 · Weeks 9 to 12 · Pipeline</p>
-            <h3>Pipeline</h3>
-            <ul>
-              <li>Posts that answer your buyers' objections.</li>
-              <li>Proof posts.</li>
-              <li>DM and follow-up steps so a reader can become a conversation.</li>
-              <li>90-day report and a plan for the next 90 days.</li>
-            </ul>
-            <p class="by-week">By week 12: you have the full system, the report and the next plan.</p>
-          </article>
-        </div>
-
-        <p class="guarantee reveal">You pay one month at a time, upfront. After month 1, you can stop and you owe nothing more.</p>
-        <div class="btn-row program-cta reveal">
-          <a class="btn btn-primary" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "GHOST"</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- INCLUDED · transplanted from PR #3 -->
-    <section id="included">
-      <div class="wrap">
-        <div class="section-head center reveal">
-          <span class="eyebrow">Included</span>
-          <h2 class="display">Everything <span class="mark">included</span></h2>
-        </div>
-        <div class="include-grid reveal">
-          <article class="card include-card">
-            <p class="num">Included · 01</p>
-            <h3>Voice interview</h3>
-            <p>One recorded call, like a podcast. I pull out your story, opinions, customer objections and offer, so you never have to write.</p>
-          </article>
-          <article class="card include-card">
-            <p class="num">Included · 02</p>
-            <h3>Positioning</h3>
-            <p>One buyer, one promise, written down before any post.</p>
-          </article>
-          <article class="card include-card">
-            <p class="num">Included · 03</p>
-            <h3>Profile rebuild</h3>
-            <p>Headline, banner, About and Featured rewritten around your offer.</p>
-          </article>
-          <article class="card include-card">
-            <p class="num">Included · 04</p>
-            <h3>Done-for-you posts</h3>
-            <p>About 3 posts a week in your voice. You approve every post. Unlimited edits.</p>
-          </article>
-          <article class="card include-card">
-            <p class="num">Included · 05</p>
-            <h3>DM and follow-up steps</h3>
-            <p>Message templates and follow-up steps, so interested readers can turn into conversations.</p>
-          </article>
-          <article class="card include-card">
-            <p class="num">Included · 06</p>
-            <h3>Monthly review</h3>
-            <p>Impressions, profile views, DMs and calls reviewed together every month.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- PROCESS · MECHANISM -->
-    <section id="process">
-      <div class="wrap">
-        <div class="section-head center">
-          <span class="eyebrow">How DFY ghostwriting works</span>
-          <h2 class="display">Interview. Create. <span class="mark">Ship.</span></h2>
-          <p>Three steps from the first call to posts going live — with you in control of every word.</p>
-        </div>
-
-        <div class="process-overview" aria-hidden="true">
-          <div class="process-node">
-            <div class="process-orb">
-              <img src="assets/images/icons/icon-3d-interview.png" alt="" width="58" height="58" loading="lazy">
-            </div>
-            <div class="kicker">Step 1</div>
-            <div class="label">Interview</div>
-          </div>
-          <div class="process-node">
-            <div class="process-orb">
-              <img src="assets/images/icons/icon-3d-pen.png" alt="" width="58" height="58" loading="lazy">
-            </div>
-            <div class="kicker">Step 2</div>
-            <div class="label">Create</div>
-          </div>
-          <div class="process-node">
-            <div class="process-orb">
-              <img src="assets/images/icons/icon-3d-calendar.png" alt="" width="58" height="58" loading="lazy">
-            </div>
-            <div class="kicker">Step 3</div>
-            <div class="label">Manage</div>
-          </div>
-        </div>
-
-        <div class="process-grid">
-          <article class="process-card">
-            <div class="step-mark">STEP 1</div>
-            <h3>We run a voice interview</h3>
-            <p class="lead">This is where <strong>you “write” the content without writing</strong>. A short call — like a podcast — so I capture how you think, sell, and talk.</p>
-            <ul>
-              <li>Your life &amp; stories</li>
-              <li>Your expertise</li>
-              <li>What you never want said</li>
-            </ul>
-            <p class="note">I record what matters, lock your voice rules, and turn that into a content system for X or LinkedIn.</p>
-          </article>
-
-          <article class="process-card">
-            <div class="step-mark">STEP 2</div>
-            <h3>I create the plan + posts</h3>
-            <p class="lead">I map the topics that fit your offer, then <strong>write the posts in your voice</strong> — not generic AI filler.</p>
-            <ul>
-              <li>Clear content pillars</li>
-              <li>Posts that sound like you</li>
-              <li>A rhythm you can keep</li>
-            </ul>
-            <p class="note">You get drafts ready to review. X, LinkedIn, or both — each channel run properly, not diluted.</p>
-          </article>
-
-          <article class="process-card">
-            <div class="step-mark">STEP 3</div>
-            <h3>You approve. I manage the rest.</h3>
-            <p class="lead">Nothing goes live without you. After you say yes, <strong>I schedule, publish, and keep the channel moving</strong>.</p>
-            <ul>
-              <li>Approval before publish</li>
-              <li>Scheduling handled</li>
-              <li>Monthly review</li>
-            </ul>
-            <p class="note">You stay in control of the message. I handle the operating work so the account doesn’t go quiet between meetings.</p>
-          </article>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- PROOF EARLY -->
-    <section id="proof">
-      <div class="wrap">
-        <div class="section-head center">
-          <span class="eyebrow">Proof · early</span>
-          <h2 class="display">I run the same system I sell.</h2>
-          <p>Own LinkedIn + X first. Client walls and notes come after the mechanism.</p>
-        </div>
-
-<div class="own-case">
-          <div class="own-case-label">My own case · LinkedIn · X</div>
-          <div class="own-case-grid">
-            <article class="own-channel">
-              <figure>
-                <img src="assets/images/proof-analytics/li-dec01-profile-analytics.png?v=20261201" alt="Andrei Lucian LinkedIn profile — 18,700 followers, 480,893 post impressions in 7 days, 2,972 profile views, 170 search appearances" loading="eager">
-              </figure>
-              <div class="own-channel-copy">
-                <div class="channel">LinkedIn</div>
-                <h3>19K followers · inbound channel</h3>
-                <p>Ghostwriting offer live on the profile. The feed pulls views, DMs, and booked conversations.</p>
-                <div class="stats">
-                  <span>1.01M impressions · 90d</span>
-                  <span>798.0K · 28 days</span>
-                  <span>35+ clients</span>
-                </div>
-              </div>
-            </article>
-            <article class="own-channel">
-              <figure>
-                <img src="assets/images/proof-analytics/own-case-x-profile.jpg?v=20261109b" alt="Andrei Lucian X profile — 5,668 followers, personal brand on X" loading="lazy">
-              </figure>
-              <div class="own-channel-copy">
-                <div class="channel">X</div>
-                <h3>Personal brand that compounds</h3>
-                <p>Daily reps. Same voice. The channel that built the authority before LinkedIn scaled inbound.</p>
-                <div class="stats">
-                  <span>5,668 followers</span>
-                  <span>35+ clients</span>
-                  <span>Daily system</span>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="own-case-label" style="margin-top:8px;">LinkedIn windows</div>
-        <div class="proof-metric-strip" aria-label="LinkedIn key metrics">
-          <div class="proof-metric">
-            <strong>1,011,976</strong>
-            <span>Impressions · 90 days</span>
-            <em>▲ 1,709% · 595,629 members</em>
-          </div>
-          <div class="proof-metric">
-            <strong>798,012</strong>
-            <span>Impressions · 28 days</span>
-            <em>▲ 814% vs prior</em>
-          </div>
-          <div class="proof-metric">
-            <strong>612,004</strong>
-            <span>Impressions · 14 days</span>
-            <em>▲ 229% vs prior</em>
-          </div>
-          <div class="proof-metric">
-            <strong>95%</strong>
-            <span>Out-of-network reach</span>
-            <em>502K members in 28 days</em>
-          </div>
-        </div>
-
-        <div class="li-results" id="linkedin-results">
-          <div class="stories-rail-wrap">
-            <div class="stories-rail" id="liResultsRail">
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec09-impressions-90d.jpg?v=20261209" alt="Analytics — 1,011,976 impressions, +1,709% vs prior 90 days, 595,629 members reached" loading="lazy">
-                <div class="meta">
-                  <h3>1.01M impressions</h3>
-                  <span class="metric">+1,709% · 90 days · 92% out-of-network</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec04-impressions-28d.jpg?v=20261204" alt="Analytics — 798,012 impressions, +814% vs prior 28 days, 502,404 members reached" loading="lazy">
-                <div class="meta">
-                  <h3>798.0K impressions</h3>
-                  <span class="metric">+814% · 28 days · 95% out-of-network</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec04-impressions-14d.jpg?v=20261204" alt="Analytics — 612,004 impressions, +229% vs prior 14 days, 419,635 members reached" loading="lazy">
-                <div class="meta">
-                  <h3>612.0K impressions</h3>
-                  <span class="metric">+229% · 14 days · 97% out-of-network</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec01-impressions-365d.jpg?v=20261201" alt="Analytics — 1,030,257 impressions, +577% vs prior 365 days, 545,462 members reached" loading="lazy">
-                <div class="meta">
-                  <h3>1.03M impressions</h3>
-                  <span class="metric">+577% · 365 days · 86% out-of-network</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec01-impressions-7d.jpg?v=20261201" alt="Analytics — 480,728 impressions, +449% vs prior 7 days, 342,240 members reached" loading="lazy">
-                <div class="meta">
-                  <h3>480.7K impressions</h3>
-                  <span class="metric">+449% · 7 days · 98% out-of-network</span>
-                </div>
-              </article>
-            </div>
-            <div class="stories-nav">
-              <div class="arrows">
-                <button type="button" class="stories-btn" id="liResultsPrev" aria-label="Previous LinkedIn result">‹</button>
-                <button type="button" class="stories-btn" id="liResultsNext" aria-label="Next LinkedIn result">›</button>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="mid-cta reveal" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin:40px 0 8px;padding:22px 18px;border:1px solid rgba(94,234,212,0.28);border-radius:16px;background:linear-gradient(180deg,rgba(94,234,212,0.08),rgba(255,255,255,0.02));">
-          <p style="margin:0;color:#e8eeef;font-size:15px;text-align:center;max-width:480px;line-height:1.45;"><strong style="color:#fff;">1.01M in 90 days.</strong> Same system on your profile — without you living in the feed.</p>
-          <div class="btn-row" style="margin:0;">
-            <a class="btn btn-li" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "GHOST"</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "COACH"</a>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- VIDEOS -->
+    <!-- SOCIAL PROOF · CLIENT VOICES -->
     <section id="videos">
       <div class="wrap">
         <div class="section-head center reveal">
           <span class="eyebrow">Client voices</span>
           <h2 class="display">They say it better than I do.</h2>
-          <p>Tap play. Real clients. Real results.</p>
+          <p>Tap play. Real clients.</p>
         </div>
 
         <div class="video-rail-wrap">
@@ -4605,1644 +4287,352 @@
       </div>
     </section>
 
-    <!-- PROOF MID -->
-    <section id="proof-mid">
+    <!-- OFFERS -->
+    <section id="pricing">
+      <div class="wrap pricing-wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Offers</span>
+          <h2 class="display">I write. Or I <span class="mark">direct.</span></h2>
+          <p>Pick done-for-you ghostwriting or 1:1 coaching. Fit first, then details in DM.</p>
+        </div>
+        <div class="offers-grid reveal">
+          <article class="card price-main offer-card">
+            <p class="eyebrow">Done-for-you</p>
+            <h3 class="offer-title">Done-for-you Ghostwriting</h3>
+            <p class="offer-line">The 90-Day Founder Inbound Program. You talk, I write, you approve.</p>
+            <p class="price">Starts at €1,000 for month 1</p>
+            <p class="fine price-note">Full details in DM.</p>
+            <ul class="check-list">
+              <li>Voice interview + voice sheet</li>
+              <li>Positioning around one buyer and one promise</li>
+              <li>Profile rebuild (headline, banner, About, Featured)</li>
+              <li>~3 posts a week in your voice</li>
+              <li>You approve every post, I publish</li>
+              <li>DM and follow-up steps</li>
+              <li>Monthly review</li>
+            </ul>
+            <p class="guarantee">You pay one month at a time, upfront. After month 1, you can stop and you owe nothing more.</p>
+            <a class="btn btn-primary btn-block" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "GHOST"</a>
+          </article>
+          <article class="card price-main offer-card">
+            <p class="eyebrow">1:1 LinkedIn Coaching</p>
+            <h3 class="offer-title">You write. I direct.</h3>
+            <p class="offer-line">1:1 LinkedIn coaching. 2 calls a month. Personal strategy and feedback on every post you send me.</p>
+            <p class="price">Details in DM.</p>
+            <ul class="check-list">
+              <li>2 calls a month</li>
+              <li>Personal strategy</li>
+              <li>Profile rebuild</li>
+              <li>Content system</li>
+              <li>DM pipeline</li>
+              <li>Feedback on your posts</li>
+              <li>No community</li>
+            </ul>
+            <p class="guarantee">You pay one month at a time, upfront. After month 1, you can stop and you owe nothing more.</p>
+            <a class="btn btn-primary btn-block" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "COACH"</a>
+          </article>
+        </div>
+        <p class="x-line">I also do X. Want both? Ask in the same DM.</p>
+        <article class="card power-card offer-card offer-card-sm reveal">
+          <h3 class="power-title">Not ready? 1:1 LinkedIn Power Session · 90 minutes · €200</h3>
+          <p>Profile, positioning and a 30-day content plan. Paid in advance.</p>
+          <p class="power-cta"><a class="btn btn-ghost" href="https://calendly.com/andrei-andreilucian/linkedin-1-1-coaching-discovery-call" target="_blank" rel="noopener">Book your session</a></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MECHANISM · 90-DAY PROGRAM -->
+    <section id="program">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Program</span>
+          <h2 class="display">The 90-Day Founder <span class="mark">Inbound Program</span></h2>
+          <p>Three months, twelve weeks. Here is what I deliver, week by week.</p>
+        </div>
+
+        <div class="timeline reveal" aria-label="12-week timeline">
+          <div class="month-ticks">
+            <h3>Month 1</h3>
+            <div class="ticks">
+              <div class="tick"><span class="n">1</span><span class="m">Voice interview done</span></div>
+              <div class="tick"><span class="n">2</span><span class="m">Profile rebuilt</span></div>
+              <div class="tick"><span class="n">3</span><span class="m">Content bank and voice sheet ready</span></div>
+              <div class="tick"><span class="n">4</span><span class="m">First posts approved</span></div>
+            </div>
+          </div>
+          <div class="month-ticks">
+            <h3>Month 2</h3>
+            <div class="ticks">
+              <div class="tick"><span class="n">5</span><span class="m">Posts running every week</span></div>
+              <div class="tick"><span class="n">6</span></div>
+              <div class="tick"><span class="n">7</span></div>
+              <div class="tick"><span class="n">8</span><span class="m">Monthly review</span></div>
+            </div>
+          </div>
+          <div class="month-ticks">
+            <h3>Month 3</h3>
+            <div class="ticks">
+              <div class="tick"><span class="n">9</span><span class="m">DM and follow-up steps delivered</span></div>
+              <div class="tick"><span class="n">10</span></div>
+              <div class="tick"><span class="n">11</span></div>
+              <div class="tick"><span class="n">12</span><span class="m">90-day report and next plan</span></div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="milestones reveal">
+          <li>Voice interview done</li>
+          <li>Profile rebuilt</li>
+          <li>Content bank and voice sheet ready</li>
+          <li>First posts approved</li>
+          <li>Posts running every week</li>
+          <li>Monthly review</li>
+          <li>DM and follow-up steps delivered</li>
+          <li>90-day report and next plan</li>
+        </ul>
+
+        <div class="month-grid reveal">
+          <article class="card month-card">
+            <p class="kicker">01 · Weeks 1 to 4 · Foundation</p>
+            <h3>Foundation</h3>
+            <ul>
+              <li>Recorded voice interview.</li>
+              <li>Positioning around one buyer and one promise.</li>
+              <li>Profile rebuild: headline, banner, About, Featured.</li>
+              <li>Content bank and voice sheet.</li>
+              <li>First posts written and approved.</li>
+            </ul>
+            <p class="by-week">By week 4: your profile is rebuilt and your first posts are approved.</p>
+          </article>
+          <article class="card month-card">
+            <p class="kicker">02 · Weeks 5 to 8 · Momentum</p>
+            <h3>Momentum</h3>
+            <ul>
+              <li>About 3 posts a week in your voice, approved by you and published by me.</li>
+              <li>A list of buyers worth engaging with.</li>
+              <li>Mid-month review of impressions, profile views and DMs.</li>
+            </ul>
+            <p class="by-week">By week 8: your posts are running every week and we have reviewed the first numbers together.</p>
+          </article>
+          <article class="card month-card">
+            <p class="kicker">03 · Weeks 9 to 12 · Pipeline</p>
+            <h3>Pipeline</h3>
+            <ul>
+              <li>Posts that answer your buyers' objections.</li>
+              <li>Proof posts.</li>
+              <li>DM and follow-up steps so a reader can become a conversation.</li>
+              <li>90-day report and a plan for the next 90 days.</li>
+            </ul>
+            <p class="by-week">By week 12: you have the full system, the report and the next plan.</p>
+          </article>
+        </div>
+
+        <p class="guarantee reveal">You pay one month at a time, upfront. After month 1, you can stop and you owe nothing more.</p>
+        <div class="btn-row program-cta reveal">
+          <a class="btn btn-primary" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "GHOST"</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MECHANISM · INCLUDED -->
+    <section id="included">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Included</span>
+          <h2 class="display">Everything <span class="mark">included</span></h2>
+        </div>
+        <div class="include-grid reveal">
+          <article class="card include-card">
+            <p class="num">Included · 01</p>
+            <h3>Voice interview</h3>
+            <p>One recorded call, like a podcast. I pull out your story, opinions, customer objections and offer, so you never have to write.</p>
+          </article>
+          <article class="card include-card">
+            <p class="num">Included · 02</p>
+            <h3>Positioning</h3>
+            <p>One buyer, one promise, written down before any post.</p>
+          </article>
+          <article class="card include-card">
+            <p class="num">Included · 03</p>
+            <h3>Profile rebuild</h3>
+            <p>Headline, banner, About and Featured rewritten around your offer.</p>
+          </article>
+          <article class="card include-card">
+            <p class="num">Included · 04</p>
+            <h3>Done-for-you posts</h3>
+            <p>About 3 posts a week in your voice. You approve every post. Unlimited edits.</p>
+          </article>
+          <article class="card include-card">
+            <p class="num">Included · 05</p>
+            <h3>DM and follow-up steps</h3>
+            <p>Message templates and follow-up steps, so interested readers can turn into conversations.</p>
+          </article>
+          <article class="card include-card">
+            <p class="num">Included · 06</p>
+            <h3>Monthly review</h3>
+            <p>Impressions, profile views, DMs and calls reviewed together every month.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MECHANISM · PROCESS -->
+    <section id="process">
       <div class="wrap">
         <div class="section-head center">
-          <span class="eyebrow">Proof · LinkedIn + X</span>
-          <h2 class="display">Breakouts on both platforms.</h2>
-          <p>LinkedIn opens inbound. X compounds the brand. Same voice. Different doors.</p>
+          <span class="eyebrow">How DFY ghostwriting works</span>
+          <h2 class="display">Interview. Create. <span class="mark">Ship.</span></h2>
+          <p>You talk. I write. You approve. Then it ships.</p>
         </div>
 
-        <div class="own-case-label" style="margin-top:36px;">Breakout posts</div>
-        <div class="post-proof-grid" id="postProofGrid">
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-dec01-post-434k-discovery.jpg?v=20261201b" alt="One post — 434,336 impressions, 99% out-of-network, 311,863 members reached" loading="lazy">
-            <figcaption>434.3K · one post · 99% out-of-network · 311.9K members</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov28b-post-304k.jpg?v=20261128c" alt="One post — 304,067 impressions in under 48 hours, 99% out-of-network, 215,447 members reached" loading="lazy">
-            <figcaption>304K · one post · under 48 hours · 99% out-of-network</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-228738.jpg?v=20261127f" alt="LinkedIn post — 228,738 impressions, 504 reactions, 41 comments, 5 reposts" loading="lazy">
-            <figcaption>228.7K · 504 reactions · 41 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-227209.jpg?v=20261127f" alt="LinkedIn post — 227,209 impressions, 503 reactions, 41 comments, 5 reposts" loading="lazy">
-            <figcaption>227.2K · 503 reactions · 41 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27b-post-227k.jpg?v=20261127e" alt="LinkedIn post — 227,076 impressions, 99% out-of-network, 160,426 members reached" loading="lazy">
-            <figcaption>227.1K · 99% out-of-network</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27-post-129k.png?v=20261127d" alt="LinkedIn post — 129,413 impressions, 98% out-of-network" loading="lazy">
-            <figcaption>129.4K · 98% out-of-network</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov28b-post-68670-discovery.jpg?v=20261128b" alt="Post — 68,670 impressions, 98% out-of-network, 48,974 members reached" loading="lazy">
-            <figcaption>68.7K · 98% out-of-network</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov28b-post-68670-engage.jpg?v=20261128b" alt="Post — 68,670 impressions, 179 reactions, 67 comments, 4 reposts" loading="lazy">
-            <figcaption>68.7K · 179 reactions · 67 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-53943.jpg?v=20261127f" alt="LinkedIn post — 53,943 impressions, 287 reactions, 113 comments, 16 reposts" loading="lazy">
-            <figcaption>53.9K · 287 reactions · 113 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov-post-51821.jpg" alt="LinkedIn post — 51,821 impressions, 279 reactions, 98 comments" loading="lazy">
-            <figcaption>51.8K · 279 reactions · 98 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-20132.jpg?v=20261127f" alt="LinkedIn post — 20,132 impressions, 113 reactions, 41 comments, 7 reposts" loading="lazy">
-            <figcaption>20.1K · 113 reactions · 41 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-19248.jpg?v=20261127f" alt="LinkedIn post — 19,248 impressions, 246 reactions, 43 comments, 10 reposts" loading="lazy">
-            <figcaption>19.2K · 246 reactions · 43 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-16655.jpg?v=20261127f" alt="LinkedIn post — 16,655 impressions, 162 reactions, 70 comments, 6 reposts" loading="lazy">
-            <figcaption>16.7K · 162 reactions · 70 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-15588.jpg?v=20261127f" alt="LinkedIn post — 15,588 impressions, 141 reactions, 192 comments, 9 reposts" loading="lazy">
-            <figcaption>15.6K · 141 reactions · 192 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-13708.jpg?v=20261127f" alt="LinkedIn post — 13,708 impressions, 175 reactions, 162 comments, 6 reposts" loading="lazy">
-            <figcaption>13.7K · 175 reactions · 162 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-12958.jpg?v=20261127f" alt="LinkedIn post — 12,958 impressions, 97 reactions, 52 comments, 2 reposts" loading="lazy">
-            <figcaption>13.0K · 97 reactions · 52 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-11098.jpg?v=20261127f" alt="LinkedIn post — 11,098 impressions, 166 reactions, 149 comments, 9 reposts" loading="lazy">
-            <figcaption>11.1K · 166 reactions · 149 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-10853.jpg?v=20261127f" alt="LinkedIn post — 10,853 impressions, 127 reactions, 132 comments, 4 reposts" loading="lazy">
-            <figcaption>10.9K · 127 reactions · 132 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-9911.jpg?v=20261127f" alt="LinkedIn post — 9,911 impressions, 108 reactions, 81 comments, 4 reposts" loading="lazy">
-            <figcaption>9.9K · 108 reactions · 81 comments</figcaption>
-          </figure>
-          <figure class="post-proof-card">
-            <img src="assets/images/proof-analytics/li-nov27c-post-4507.jpg?v=20261127f" alt="LinkedIn post — 4,507 impressions, 208 reactions, 71 comments, 7 reposts" loading="lazy">
-            <figcaption>4.5K · 208 reactions · 71 comments</figcaption>
-          </figure>
-        </div>
-
-
-
-        <details class="proof-vault" id="proofVaultMid">
-          <summary>See full LinkedIn + X proof <span>Tap to open every screenshot</span></summary>
-          <div class="proof-vault-body">
-        <div class="own-case-label" style="margin-top:12px;">LinkedIn receipts · biggest numbers</div>
-        <p class="block-sub" style="margin:0 0 12px; opacity:.72;">Biggest analytics first. Client wins close the rail — use the arrows to check all.</p>
-        <div class="proof-block proof-block--wall">
-          <div class="shot-rail-wrap">
-            <div class="shot-rail" id="liReceiptRail">
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-receipt-509k-365d.jpg?v=20261112c" alt="509K impressions · +51% · 365 days" loading="lazy">
-              <figcaption>509K impressions · +51% · 365 days</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-receipt-444k-365d.jpg?v=20261112c" alt="444.4K impressions · +208% · 365 days" loading="lazy">
-              <figcaption>444.4K impressions · +208% · 365 days</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-receipt-312k-90d.jpg?v=20261112c" alt="312.7K impressions · +479% · 90 days" loading="lazy">
-              <figcaption>312.7K impressions · +479% · 90 days</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-receipt-287k-14d.jpg?v=20261112c" alt="287.6K impressions · +1,150% · 14 days" loading="lazy">
-              <figcaption>287.6K impressions · +1,150% · 14 days</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-receipt-231k-28d.jpg?v=20261112c" alt="231.6K impressions · +287% · 28 days" loading="lazy">
-              <figcaption>231.6K impressions · +287% · 28 days</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-receipt-206k-14d.jpg?v=20261112c" alt="206.9K impressions · +740% · 14 days" loading="lazy">
-              <figcaption>206.9K impressions · +740% · 14 days</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-receipt-167k-7d.jpg?v=20261112c" alt="167.9K impressions · +330% · 7 days" loading="lazy">
-              <figcaption>167.9K impressions · +330% · 7 days</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-receipt-145k-365d.jpg?v=20261112c" alt="145.9K impressions · +2,008% · 365 days" loading="lazy">
-              <figcaption>145.9K impressions · +2,008% · 365 days</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-receipt-125k-90d.jpg?v=20261112c" alt="125.7K impressions · +281% · 90 days" loading="lazy">
-              <figcaption>125.7K impressions · +281% · 90 days</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-receipt-87k-90d.jpg?v=20261112c" alt="87.3K impressions · +375% · 90 days" loading="lazy">
-              <figcaption>87.3K impressions · +375% · 90 days</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/story-li-90day.png" alt="58.5K impressions · under 90 days" loading="lazy">
-              <figcaption>58.5K impressions · &lt;90 days</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/story-li-ladder.png" alt="243 → 1,042 engagements" loading="lazy">
-              <figcaption>243 → 1,042 engagements</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/story-li-spike.png" alt="Elena V. · 1,635 → 2,691 · LinkedIn engagements" loading="lazy">
-              <figcaption>Elena V. · 1,635 → 2,691 · LinkedIn engagements</figcaption>
-            </figure>
+        <div class="process-overview" aria-hidden="true">
+          <div class="process-node">
+            <div class="process-orb">
+              <img src="assets/images/icons/icon-3d-interview.png" alt="" width="58" height="58" loading="lazy">
             </div>
-            <div class="stories-nav" aria-label="Browse all LinkedIn receipts">
-              <div class="arrows">
-                <button type="button" class="stories-btn" id="liReceiptRailPrev" aria-label="Previous LinkedIn receipt">‹</button>
-                <button type="button" class="stories-btn" id="liReceiptRailNext" aria-label="Next LinkedIn receipt">›</button>
-              </div>
+            <div class="kicker">Step 1</div>
+            <div class="label">Interview</div>
+          </div>
+          <div class="process-node">
+            <div class="process-orb">
+              <img src="assets/images/icons/icon-3d-pen.png" alt="" width="58" height="58" loading="lazy">
             </div>
+            <div class="kicker">Step 2</div>
+            <div class="label">Create</div>
+          </div>
+          <div class="process-node">
+            <div class="process-orb">
+              <img src="assets/images/icons/icon-3d-calendar.png" alt="" width="58" height="58" loading="lazy">
+            </div>
+            <div class="kicker">Step 3</div>
+            <div class="label">Ship</div>
           </div>
         </div>
 
-        <div class="own-case-label" style="margin-top:36px;">LinkedIn engagement</div>
-        <p class="block-sub" style="margin:0 0 12px; opacity:.72;">Reactions · comments · reposts — highest first. Use the arrows to check all.</p>
-        <div class="proof-block proof-block--wall">
-          <div class="shot-rail-wrap">
-            <div class="shot-rail" id="liEngageRail">
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-dec01-post-434k-discovery.jpg?v=20261201b" alt="434,336 impressions · one post · 99% out-of-network · 311,863 members reached" loading="lazy">
-              <figcaption>434.3K · one post · 99% out-of-network</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov28b-post-304k.jpg?v=20261128c" alt="304,067 impressions · one post · under 48 hours · 99% out-of-network" loading="lazy">
-              <figcaption>304K · one post · under 48 hours</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-228738.jpg?v=20261127f" alt="228,738 impressions · 504 reactions · 41 comments" loading="lazy">
-              <figcaption>228.7K · 504 reactions · 41 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-227209.jpg?v=20261127f" alt="227,209 impressions · 503 reactions · 41 comments" loading="lazy">
-              <figcaption>227.2K · 503 reactions · 41 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-53943.jpg?v=20261127f" alt="53,943 impressions · 287 reactions · 113 comments · 16 reposts" loading="lazy">
-              <figcaption>53.9K · 287 reactions · 113 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-19248.jpg?v=20261127f" alt="19,248 impressions · 246 reactions · 43 comments · 10 reposts" loading="lazy">
-              <figcaption>19.2K · 246 reactions · 43 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-4507.jpg?v=20261127f" alt="4,507 impressions · 208 reactions · 71 comments · 7 reposts" loading="lazy">
-              <figcaption>4.5K · 208 reactions · 71 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-68739.jpg?v=20261127f" alt="68,739 impressions · 179 reactions · 68 comments" loading="lazy">
-              <figcaption>68.7K · 179 reactions · 68 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-13708.jpg?v=20261127f" alt="13,708 impressions · 175 reactions · 162 comments" loading="lazy">
-              <figcaption>13.7K · 175 reactions · 162 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-11098.jpg?v=20261127f" alt="11,098 impressions · 166 reactions · 149 comments" loading="lazy">
-              <figcaption>11.1K · 166 reactions · 149 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-16655.jpg?v=20261127f" alt="16,655 impressions · 162 reactions · 70 comments" loading="lazy">
-              <figcaption>16.7K · 162 reactions · 70 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-15588.jpg?v=20261127f" alt="15,588 impressions · 141 reactions · 192 comments" loading="lazy">
-              <figcaption>15.6K · 141 reactions · 192 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-10853.jpg?v=20261127f" alt="10,853 impressions · 127 reactions · 132 comments" loading="lazy">
-              <figcaption>10.9K · 127 reactions · 132 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-20132.jpg?v=20261127f" alt="20,132 impressions · 113 reactions · 41 comments" loading="lazy">
-              <figcaption>20.1K · 113 reactions · 41 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-9911.jpg?v=20261127f" alt="9,911 impressions · 108 reactions · 81 comments" loading="lazy">
-              <figcaption>9.9K · 108 reactions · 81 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov27c-post-12958.jpg?v=20261127f" alt="12,958 impressions · 97 reactions · 52 comments" loading="lazy">
-              <figcaption>13.0K · 97 reactions · 52 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-engage-352-225.jpg?v=20261112e" alt="352 reactions · 225 comments · 4 reposts" loading="lazy">
-              <figcaption>352 reactions · 225 comments · 4 reposts</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-engage-287-103.jpg?v=20261112e" alt="287 reactions · 103 comments · 13 reposts" loading="lazy">
-              <figcaption>287 reactions · 103 comments · 13 reposts</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-engage-239-43.jpg?v=20261112e" alt="239 reactions · 43 comments · 9 reposts" loading="lazy">
-              <figcaption>239 reactions · 43 comments · 9 reposts</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-engage-205-69.jpg?v=20261112e" alt="205 reactions · 69 comments · 4 reposts" loading="lazy">
-              <figcaption>205 reactions · 69 comments · 4 reposts</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-engage-174-162.jpg?v=20261112e" alt="174 reactions · 162 comments · 6 reposts" loading="lazy">
-              <figcaption>174 reactions · 162 comments · 6 reposts</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-engage-157-70.jpg?v=20261112e" alt="157 reactions · 70 comments · 4 reposts" loading="lazy">
-              <figcaption>157 reactions · 70 comments · 4 reposts</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-engage-145-192.jpg?v=20261112e" alt="145 reactions · 192 comments · 9 reposts" loading="lazy">
-              <figcaption>145 reactions · 192 comments · 9 reposts</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-engage-112-30.jpg?v=20261112e" alt="112 reactions · 30 comments · 4 reposts" loading="lazy">
-              <figcaption>112 reactions · 30 comments · 4 reposts</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-engage-108-81.jpg?v=20261112e" alt="108 reactions · 81 comments · 4 reposts" loading="lazy">
-              <figcaption>108 reactions · 81 comments · 4 reposts</figcaption>
-            </figure>
-            </div>
-            <div class="stories-nav" aria-label="Browse LinkedIn engagement">
-              <div class="arrows">
-                <button type="button" class="stories-btn" id="liEngageRailPrev" aria-label="Previous engagement">‹</button>
-                <button type="button" class="stories-btn" id="liEngageRailNext" aria-label="Next engagement">›</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="own-case-label" style="margin-top:36px;">X receipts · biggest numbers first</div>
-        <p class="block-sub" style="margin:0 0 12px; opacity:.72;">53M → down. Highest windows lead. Drag or arrows · click to enlarge.</p>
-        <div class="proof-block proof-block--wall">
-          <div class="shot-rail-wrap">
-            <div class="shot-rail" id="xReceiptRail">
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-receipt-53m.jpg?v=20261112c" alt="53.3M impressions · +626%" loading="lazy">
-              <figcaption>53.3M impressions · +626%</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-receipt-6m.jpg?v=20261112c" alt="6M impressions · +363% · 3M" loading="lazy">
-              <figcaption>6M impressions · +363% · 3M</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-receipt-5m.jpg?v=20261112c" alt="5M impressions · +214% · 3M" loading="lazy">
-              <figcaption>5M impressions · +214% · 3M</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-receipt-2m8.jpg?v=20261112c" alt="2.8M impressions · Cold start window" loading="lazy">
-              <figcaption>2.8M impressions · Cold start window</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-receipt-2m3-183k.jpg?v=20261112c" alt="2.3M impressions · 183.9K followers window" loading="lazy">
-              <figcaption>2.3M impressions · 183.9K followers window</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-receipt-2m3-1k1.jpg?v=20261112c" alt="2.3M impressions · +212% · 1.1K base" loading="lazy">
-              <figcaption>2.3M impressions · +212% · 1.1K base</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/story-x-2k-1m.png" alt="483.8K → 1M impressions" loading="lazy">
-              <figcaption>483.8K → 1M impressions</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/story-x-67-to-2k8.png" alt="67 → 2.8K followers · 1.1M impressions" loading="lazy">
-              <figcaption>67 → 2.8K followers · 1.1M impressions</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-receipt-825k.jpg?v=20261112c" alt="825.5K impressions · +60%" loading="lazy">
-              <figcaption>825.5K impressions · +60%</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/story-x-spike.png" alt="170 views → 345.1K impressions" loading="lazy">
-              <figcaption>170 views → 345.1K impressions</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-receipt-327k.jpg?v=20261112c" alt="327.2K impressions · +45%" loading="lazy">
-              <figcaption>327.2K impressions · +45%</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-receipt-284k.jpg?v=20261112c" alt="284.8K impressions · Breakout window" loading="lazy">
-              <figcaption>284.8K impressions · Breakout window</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/story-engagement-breakout.png" alt="~100 views → 1.6K · breakout" loading="lazy">
-              <figcaption>~100 views → 1.6K · breakout</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/story-new-account-7k.png" alt="Marcus L. · 9 → 7K views · new account breakout" loading="lazy">
-              <figcaption>Marcus L. · 9 → 7K views · new account breakout</figcaption>
-            </figure>
-            </div>
-            <div class="stories-nav" aria-label="Browse all X receipts">
-              <div class="arrows">
-                <button type="button" class="stories-btn" id="xReceiptRailPrev" aria-label="Previous X receipt">‹</button>
-                <button type="button" class="stories-btn" id="xReceiptRailNext" aria-label="Next X receipt">›</button>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="own-case-label" style="margin-top:36px;">X engagement</div>
-        <p class="block-sub" style="margin:0 0 12px; opacity:.72;">Views · likes · replies — highest first. Use the arrows to check all.</p>
-        <div class="proof-block proof-block--wall">
-          <div class="shot-rail-wrap">
-            <div class="shot-rail" id="xEngageRail">
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-engage-11k4.jpg?v=20261112f" alt="11.4K views · 349 likes · 141 replies" loading="lazy">
-              <figcaption>11.4K views · 349 likes · 141 replies</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-engage-11k2.jpg?v=20261112f" alt="11.2K views · 312 likes · 258 replies" loading="lazy">
-              <figcaption>11.2K views · 312 likes · 258 replies</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-engage-5957.jpg?v=20261112f" alt="5,957 views · 139 likes · 77 replies" loading="lazy">
-              <figcaption>5,957 views · 139 likes · 77 replies</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-engage-5410.jpg?v=20261112f" alt="5,410 views · 170 likes · 152 replies" loading="lazy">
-              <figcaption>5,410 views · 170 likes · 152 replies</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-engage-2061.jpg?v=20261112f" alt="2,061 views · 78 likes · 48 replies" loading="lazy">
-              <figcaption>2,061 views · 78 likes · 48 replies</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-engage-1985.jpg?v=20261112f" alt="1,985 views · 66 likes · 38 replies" loading="lazy">
-              <figcaption>1,985 views · 66 likes · 38 replies</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-engage-1573.jpg?v=20261112f" alt="1,573 views · 81 likes · 66 replies" loading="lazy">
-              <figcaption>1,573 views · 81 likes · 66 replies</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-engage-1407.jpg?v=20261112f" alt="1,407 views · 65 likes · 33 replies" loading="lazy">
-              <figcaption>1,407 views · 65 likes · 33 replies</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-engage-1170.jpg?v=20261112f" alt="1,170 views · 60 likes · 41 replies" loading="lazy">
-              <figcaption>1,170 views · 60 likes · 41 replies</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/x-engage-1003.jpg?v=20261112f" alt="1,003 views · 52 likes · 32 replies" loading="lazy">
-              <figcaption>1,003 views · 52 likes · 32 replies</figcaption>
-            </figure>
-            </div>
-            <div class="stories-nav" aria-label="Browse X engagement">
-              <div class="arrows">
-                <button type="button" class="stories-btn" id="xEngageRailPrev" aria-label="Previous X engagement">‹</button>
-                <button type="button" class="stories-btn" id="xEngageRailNext" aria-label="Next X engagement">›</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-          </div>
-        </details>
-
-<div class="mid-cta reveal" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin:40px 0 8px;padding:22px 18px;border:1px solid rgba(94,234,212,0.22);border-radius:16px;background:rgba(255,255,255,0.03);">
-          <p style="margin:0;color:#e8eeef;font-size:14px;text-align:center;max-width:440px;">Ready for DFY ghostwriting on LinkedIn + X?</p>
-          <div class="btn-row" style="margin:0;">
-            <a class="btn btn-li" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "GHOST"</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "COACH"</a>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- FILTER -->
-    <section id="for">
-      <div class="wrap">
-        <div class="section-head center reveal">
-          <span class="eyebrow">Who this is for</span>
-          <h2 class="display">Built for founders who treat the brand like an <span class="mark">asset</span>.</h2>
-          <p>If you want shortcuts, this isn’t it. Better we find out now.</p>
-        </div>
-        <div class="filter-grid reveal">
-          <div class="filter-card ready">
-            <h3>You're ready if</h3>
+        <div class="process-grid">
+          <article class="process-card">
+            <div class="step-mark">STEP 1</div>
+            <h3>We run a voice interview</h3>
+            <p class="lead">A short call, like a podcast. I capture how you think, sell, and talk.</p>
             <ul>
-              <li>You have a real offer and treat personal brand as a business asset</li>
-              <li>You’re too busy to write alone — or you write and want a sharper system</li>
-              <li>You’ll approve work (ghostwriting) or take direction (coaching)</li>
-              <li>You’ll give it 90 days so the loop can compound</li>
-              <li>You want content that sounds like you — not ChatGPT with a suit on</li>
+              <li>Your life &amp; stories</li>
+              <li>Your expertise</li>
+              <li>What you never want said</li>
             </ul>
-          </div>
-          <div class="filter-card not">
-            <h3>Not for you if</h3>
+            <p class="note">I lock your voice rules and turn them into a content system.</p>
+          </article>
+
+          <article class="process-card">
+            <div class="step-mark">STEP 2</div>
+            <h3>I create the plan + posts</h3>
+            <p class="lead">I map topics that fit your offer, then write the posts in your voice.</p>
             <ul>
-              <li>You want overnight growth from a long-term channel</li>
-              <li>You’re shopping for the cheapest AI content package</li>
-              <li>You need guaranteed income or guaranteed virality</li>
-              <li>You want me to invent a personality you don’t have</li>
-              <li>You need a refund promise or “ROI or money back” deal</li>
+              <li>Clear content pillars</li>
+              <li>Posts that sound like you</li>
+              <li>A rhythm you can keep</li>
             </ul>
-          </div>
+            <p class="note">You get drafts ready to review. Nothing generic.</p>
+          </article>
+
+          <article class="process-card">
+            <div class="step-mark">STEP 3</div>
+            <h3>You approve. I manage the rest.</h3>
+            <p class="lead">Nothing goes live without you. After you say yes, I schedule and publish.</p>
+            <ul>
+              <li>Approval before publish</li>
+              <li>Scheduling handled</li>
+              <li>Monthly review</li>
+            </ul>
+            <p class="note">You stay in control. I keep the account moving.</p>
+          </article>
         </div>
+
       </div>
     </section>
 
-
-    <!-- HOW TO START -->
-    <section id="start">
-      <div class="wrap">
-        <div class="section-head center reveal">
-          <span class="eyebrow">How to start</span>
-          <h2 class="display">Three steps. No pitch deck.</h2>
-          <p>One LinkedIn message. Fit check. Price. Start.</p>
-        </div>
-        <div class="start-path reveal">
-          <article class="start-step is-first">
-            <div class="step-kicker">Step one</div>
-            <h3>Send the DM</h3>
-            <p>Write <strong>GHOST</strong> (I write) or <strong>COACH</strong> (you write, I direct). That’s the whole application.</p>
-            <div class="step-meta">Opens LinkedIn · 30 seconds</div>
-          </article>
-          <article class="start-step">
-            <div class="step-kicker">Step two</div>
-            <h3>Quick fit check</h3>
-            <p>Channel, offer, timeline. LinkedIn, X, or both. If it’s not a match, I’ll say so.</p>
-            <div class="step-meta">No pitch deck · no pressure</div>
-          </article>
-          <article class="start-step">
-            <div class="step-kicker">Step three</div>
-            <h3>We start</h3>
-            <p>If fit is clear, we lock the plan and ship. If not, we don’t. Month to month.</p>
-            <div class="step-meta">Clear yes · then we begin</div>
-          </article>
-        </div>
-        <div class="start-cta reveal">
-          <p><strong>Ready?</strong> Most founders start with ghostwriting on LinkedIn + X.</p>
-          <div class="btn-row">
-            <a class="btn btn-li" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "GHOST"</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/messaging/compose/?recipient=theandreilucian" target="_blank" rel="noopener">DM "COACH"</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROOF END · CLIENT NOTES -->
+    <!-- RESULTS -->
     <section id="results">
       <div class="wrap">
         <div class="section-head center reveal">
-          <span class="eyebrow">Proof · close</span>
-          <h2 class="display">Messages + full wall.</h2>
-          <p>Keep going for FAQ — or open the vault for every LinkedIn + X screenshot.</p>
+          <span class="eyebrow">Results</span>
+          <h2 class="display">I run the same system I sell.</h2>
+          <p>Own LinkedIn numbers first. Then client results.</p>
         </div>
-        <details class="proof-vault" id="proofVaultClose">
-          <summary>See inbox + full receipt wall <span>Tap to open LinkedIn + X screenshots</span></summary>
-          <div class="proof-vault-body">
-        <div class="proof-block proof-block--wall">
-          <div class="shot-rail-wrap">
-          <div class="shot-rail" id="testimonialRail">
+
+        <div class="proof-metric-strip" aria-label="Andrei LinkedIn metrics">
+          <div class="proof-metric">
+            <strong>1.01M</strong>
+            <span>Impressions · 90 days</span>
+            <em>▲ 1,709% · 595,629 members</em>
+          </div>
+          <div class="proof-metric">
+            <strong>19K</strong>
+            <span>LinkedIn followers</span>
+            <em>Inbound channel</em>
+          </div>
+          <div class="proof-metric">
+            <strong>434K</strong>
+            <span>One post · 99% out-of-network</span>
+            <em>311.9K members reached</em>
+          </div>
+          <div class="proof-metric">
+            <strong>35+</strong>
+            <span>Clients worked with</span>
+            <em>Same system, their voice</em>
+          </div>
+        </div>
+
+        <div class="own-case">
+          <div class="own-case-label">My own case · LinkedIn</div>
+          <div class="own-case-grid">
+            <article class="own-channel">
+              <figure>
+                <img src="assets/images/proof-analytics/li-dec01-profile-analytics.png?v=20261201" alt="Andrei Lucian LinkedIn profile — 18,700 followers, 480,893 post impressions in 7 days, 2,972 profile views, 170 search appearances" loading="lazy">
+              </figure>
+              <div class="own-channel-copy">
+                <div class="channel">LinkedIn</div>
+                <h3>19K followers · inbound channel</h3>
+                <p>The feed pulls views, DMs, and booked conversations.</p>
+                <div class="stats">
+                  <span>1.01M impressions · 90d</span>
+                  <span>798.0K · 28 days</span>
+                  <span>35+ clients</span>
+                </div>
+              </div>
+            </article>
+            <article class="own-channel">
+              <figure>
+                <img src="assets/images/proof-analytics/li-dec01-post-434k-discovery.jpg?v=20261201b" alt="One post — 434,336 impressions, 99% out-of-network, 311,863 members reached" loading="lazy">
+              </figure>
+              <div class="own-channel-copy">
+                <div class="channel">Breakout post</div>
+                <h3>434K impressions · one post</h3>
+                <p>99% out-of-network. Discovery without living on the feed.</p>
+                <div class="stats">
+                  <span>434.3K impressions</span>
+                  <span>99% out-of-network</span>
+                  <span>311.9K members</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="client-results reveal">
+          <div class="own-case-label">Client results</div>
+          <div class="client-results-grid">
             <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov-post-51821.jpg" alt="LinkedIn post — 51,821 impressions" loading="lazy">
-              <figcaption>51.8K impressions · 279 reactions · 98 comments</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov-post-19619.jpg" alt="LinkedIn post — 19,619 impressions" loading="lazy">
-              <figcaption>19.6K impressions · 109 reactions</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/proof-analytics/li-nov-post-16947.jpg" alt="LinkedIn post — 16,947 impressions" loading="lazy">
-              <figcaption>16.9K impressions · 223 reactions</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/story-li-spike.png" alt="Elena V. · 1,635 → 2,691" loading="lazy">
-              <figcaption>Elena V. · 1,635 → 2,691</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/story-new-account-7k.png" alt="Marcus L. · 9 → 7K views" loading="lazy">
-              <figcaption>Marcus L. · 9 → 7K views</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/story-x-high-er.png" alt="Priya N. · 11.5% ER · 69.2K" loading="lazy">
-              <figcaption>Priya N. · 11.5% ER · 69.2K</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Sean%20-%20LinkedIn%20Ghostwriting%20Testimonial.jpg" alt="Sean LinkedIn ghostwriting testimonial" loading="lazy">
-              <figcaption>Sean · LinkedIn Ghostwriting</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/msg-02.jpg" alt="Patanza message" loading="lazy">
+              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Patanza.jpg" alt="Patanza LinkedIn profile before and after" loading="lazy">
               <figcaption>Patanza · 57 → 1,560 followers</figcaption>
             </figure>
             <figure class="shot-card">
-              <img src="assets/images/testimonials/Mike%20(2).jpg" alt="Mike testimonial" loading="lazy">
-              <figcaption>Mike · Personal Branding Coach</figcaption>
+              <img src="assets/images/client-stories/story-li-spike.png" alt="Elena V. LinkedIn engagements from 1,635 to 2,691" loading="lazy">
+              <figcaption>Elena V. · 1,635 → 2,691 LinkedIn engagements</figcaption>
             </figure>
             <figure class="shot-card">
-              <img src="assets/images/testimonials/Glenn.jpg" alt="Glenn testimonial" loading="lazy">
-              <figcaption>Glenn · Agency Owner</figcaption>
+              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Mike.jpg" alt="Mike LinkedIn profile before and after" loading="lazy">
+              <figcaption>Mike · profile rebuilt, last post 1 day ago</figcaption>
             </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Alex.jpg" alt="Alex testimonial" loading="lazy">
-              <figcaption>Alex · Brand Strategist</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Alex%20Stefan.jpg" alt="Alex Stefan testimonial" loading="lazy">
-              <figcaption>Alex Stefan · Real Estate Investor</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Andrei%20Matei.jpg" alt="Andrei Matei testimonial" loading="lazy">
-              <figcaption>Andrei Matei · Digital Marketer</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Dan%20Munteanu.jpg" alt="Dan Munteanu testimonial" loading="lazy">
-              <figcaption>Dan Munteanu · Content Strategist</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/David.jpg" alt="David testimonial" loading="lazy">
-              <figcaption>David · Content Creator</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Ioanaa%20(2).jpg" alt="Ioana testimonial" loading="lazy">
-              <figcaption>Ioana · Ghostwriter on X</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Matei.jpg" alt="Matei testimonial" loading="lazy">
-              <figcaption>Matei · Ecommerce Founder</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Miguel.jpg" alt="Miguel testimonial" loading="lazy">
-              <figcaption>Miguel</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Patanzaa.jpg" alt="Patanzaa testimonial" loading="lazy">
-              <figcaption>Patanzaa · Digital Writer</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Roxana.jpg" alt="Roxana testimonial" loading="lazy">
-              <figcaption>Roxana</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Sava.jpg" alt="Sava testimonial" loading="lazy">
-              <figcaption>Sava</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Shahzod.jpg" alt="Shahzod testimonial" loading="lazy">
-              <figcaption>Shahzod · Growth Strategist</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Shahzodd.jpg" alt="Shahzodd testimonial" loading="lazy">
-              <figcaption>Shahzodd · Growth Strategist</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Upwork%20Project.jpg" alt="Upwork project case study" loading="lazy">
-              <figcaption>Upwork Project · Case Study</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/msg-01.jpg" alt="Client message" loading="lazy">
-              <figcaption>Client message</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/msg-03.jpg" alt="Sean LinkedIn message" loading="lazy">
-              <figcaption>Sean · LinkedIn message</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/msg-04.jpg" alt="Mike message" loading="lazy">
-              <figcaption>Mike · Message</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/client-stories/msg-06.jpg" alt="Glenn message" loading="lazy">
-              <figcaption>Glenn · Message</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Before%20-%20After%20transformation/an.jpg" alt="Before after transformation" loading="lazy">
-              <figcaption>Before → after</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Andrei.jpg" alt="Andrei before after" loading="lazy">
-              <figcaption>Andrei · Before → after</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Ioana.jpg" alt="Ioana before after" loading="lazy">
-              <figcaption>Ioana · Before → after</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Jack.jpg" alt="Jack before after" loading="lazy">
-              <figcaption>Jack · Before → after</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Mike.jpg" alt="Mike before after" loading="lazy">
-              <figcaption>Mike · Before → after</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Patanza.jpg" alt="Patanza before after" loading="lazy">
-              <figcaption>Patanza · Before → after</figcaption>
-            </figure>
-            <figure class="shot-card">
-              <img src="assets/images/testimonials/Before%20-%20After%20transformation/Sultan.jpg" alt="Sultan before after" loading="lazy">
-              <figcaption>Sultan · Before → after</figcaption>
-            </figure>
-          </div>
-          <div class="stories-nav">
-            <div class="arrows">
-              <button type="button" class="stories-btn" id="testimonialRailPrev" aria-label="Previous">‹</button>
-              <button type="button" class="stories-btn" id="testimonialRailNext" aria-label="Next">›</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-<div class="dead-revivals">
-
-          <div class="stories-head" id="stories" style="margin-top:64px;">
-            <div class="pill">Receipt wall</div>
-            <h2 class="display">The receipt <em>wall.</em></h2>
-            <p>Newest LinkedIn windows first · then client + X receipts. Drag or arrows · click to enlarge.</p>
-          </div>
-
-          <div class="stories-rail-wrap">
-            <div class="stories-rail" id="storiesRail">
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec09-impressions-90d.jpg?v=20261209" alt="1,011,976 impressions · +1,709% · 90 days · 595,629 members reached" loading="lazy">
-                <div class="meta">
-                  <h3>1.01M</h3>
-                  <span class="metric">+1,709% · 90 days · 92% OON</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec04-impressions-90d.jpg?v=20261204" alt="950,169 impressions · +1,522% · 90 days · prior window" loading="lazy">
-                <div class="meta">
-                  <h3>950.2K</h3>
-                  <span class="metric">+1,522% · 90 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec04-impressions-28d.jpg?v=20261204" alt="798,012 impressions · +814% · 28 days" loading="lazy">
-                <div class="meta">
-                  <h3>798.0K</h3>
-                  <span class="metric">+814% · 28 days · 95% OON</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec04-impressions-14d.jpg?v=20261204" alt="612,004 impressions · +229% · 14 days" loading="lazy">
-                <div class="meta">
-                  <h3>612.0K</h3>
-                  <span class="metric">+229% · 14 days · 97% OON</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec01-impressions-365d.jpg?v=20261201" alt="1,030,257 impressions · +577% · 365 days" loading="lazy">
-                <div class="meta">
-                  <h3>1.03M</h3>
-                  <span class="metric">+577% · 365 days · 86% OON</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec01-impressions-90d.jpg?v=20261201" alt="895,247 impressions · +1,421% · 90 days · prior window" loading="lazy">
-                <div class="meta">
-                  <h3>895.2K</h3>
-                  <span class="metric">+1,421% · 90 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec01-impressions-28d.jpg?v=20261201" alt="764,598 impressions · +991% · 28 days · prior window" loading="lazy">
-                <div class="meta">
-                  <h3>764.6K</h3>
-                  <span class="metric">+991% · 28 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec01-impressions-14d.jpg?v=20261201" alt="568,235 impressions · +189% · 14 days · prior window" loading="lazy">
-                <div class="meta">
-                  <h3>568.2K</h3>
-                  <span class="metric">+189% · 14 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec01-impressions-7d.jpg?v=20261201" alt="480,728 impressions · +449% · 7 days" loading="lazy">
-                <div class="meta">
-                  <h3>480.7K</h3>
-                  <span class="metric">+449% · 7 days · 98% OON</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov28b-impressions-90d.jpg?v=20261128b" alt="731,395 impressions · 90 days · prior window" loading="lazy">
-                <div class="meta">
-                  <h3>731.4K</h3>
-                  <span class="metric">+1,180% · 90 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov28b-impressions-28d.jpg?v=20261128b" alt="615,218 impressions · 28 days · prior window" loading="lazy">
-                <div class="meta">
-                  <h3>615.2K</h3>
-                  <span class="metric">+846% · 28 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov28b-impressions-14d.jpg?v=20261128b" alt="412,860 impressions · 14 days · prior window" loading="lazy">
-                <div class="meta">
-                  <h3>412.9K</h3>
-                  <span class="metric">+104% · 14 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov28b-impressions-7d.jpg?v=20261128b" alt="386,515 impressions · 7 days · prior window" loading="lazy">
-                <div class="meta">
-                  <h3>386.5K</h3>
-                  <span class="metric">+1,369% · 7 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov28-impressions-90d.jpg?v=20261128a" alt="701,597 impressions · 90 days" loading="lazy">
-                <div class="meta">
-                  <h3>701.6K</h3>
-                  <span class="metric">+1,128% · 90 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov28-impressions-28d.jpg?v=20261128a" alt="585,416 impressions · 28 days" loading="lazy">
-                <div class="meta">
-                  <h3>585.4K</h3>
-                  <span class="metric">+800% · 28 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov28-impressions-14d.jpg?v=20261128a" alt="383,060 impressions · 14 days" loading="lazy">
-                <div class="meta">
-                  <h3>383.1K</h3>
-                  <span class="metric">+89% · 14 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov28-impressions-7d.jpg?v=20261128a" alt="356,708 impressions · 7 days" loading="lazy">
-                <div class="meta">
-                  <h3>356.7K</h3>
-                  <span class="metric">+1,255% · 7 days · prior window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec01-profile-analytics.png?v=20261201" alt="Profile — 18,700 followers, 480,893 post impressions in 7 days, 2,972 profile views" loading="lazy">
-                <div class="meta">
-                  <h3>Profile · 480.9K</h3>
-                  <span class="metric">7 days · 2,972 profile views · 19K followers</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov28b-post-68670-discovery.jpg?v=20261128b" alt="Post · 68,670 impressions · 98% out-of-network" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 68.7K</h3>
-                  <span class="metric">98% out-of-network · 49K members</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov28b-post-68670-engage.jpg?v=20261128b" alt="Post · 68,670 impressions · 179 reactions · 67 comments" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 179 reactions</h3>
-                  <span class="metric">68.7K · 67 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-dec01-post-434k-discovery.jpg?v=20261201b" alt="One post · 434,336 impressions · 99% out-of-network · 311,863 members" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 434.3K</h3>
-                  <span class="metric">99% OON · 311.9K members</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov28b-post-304k.jpg?v=20261128c" alt="One post · 304,067 impressions · under 48 hours" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 304K</h3>
-                  <span class="metric">Under 48 hours · 99% OON</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27b-post-227k.jpg?v=20261127e" alt="LinkedIn post · 227,076 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 227.1K</h3>
-                  <span class="metric">99% out-of-network</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27b-post-227k-engage.jpg?v=20261127e" alt="LinkedIn post · 227,209 impressions · 503 reactions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 503 reactions</h3>
-                  <span class="metric">227.2K impressions · 41 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27-post-129k.png?v=20261127d" alt="LinkedIn post · 129,413 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 129.4K</h3>
-                  <span class="metric">98% out-of-network</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-228738.jpg?v=20261127f" alt="LinkedIn post · 228,738 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 228.7K</h3>
-                  <span class="metric">504 reactions · 41 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-227209.jpg?v=20261127f" alt="LinkedIn post · 227,209 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 227.2K</h3>
-                  <span class="metric">503 reactions · 41 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-68739.jpg?v=20261127f" alt="LinkedIn post · 68,739 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 68.7K</h3>
-                  <span class="metric">179 reactions · 68 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-53943.jpg?v=20261127f" alt="LinkedIn post · 53,943 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 53.9K</h3>
-                  <span class="metric">287 reactions · 113 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-20132.jpg?v=20261127f" alt="LinkedIn post · 20,132 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 20.1K</h3>
-                  <span class="metric">113 reactions · 41 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-19248.jpg?v=20261127f" alt="LinkedIn post · 19,248 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 19.2K</h3>
-                  <span class="metric">246 reactions · 43 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-16655.jpg?v=20261127f" alt="LinkedIn post · 16,655 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 16.7K</h3>
-                  <span class="metric">162 reactions · 70 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-15588.jpg?v=20261127f" alt="LinkedIn post · 15,588 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 15.6K</h3>
-                  <span class="metric">141 reactions · 192 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-13708.jpg?v=20261127f" alt="LinkedIn post · 13,708 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 13.7K</h3>
-                  <span class="metric">175 reactions · 162 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-12958.jpg?v=20261127f" alt="LinkedIn post · 12,958 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 13.0K</h3>
-                  <span class="metric">97 reactions · 52 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-11098.jpg?v=20261127f" alt="LinkedIn post · 11,098 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 11.1K</h3>
-                  <span class="metric">166 reactions · 149 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-10853.jpg?v=20261127f" alt="LinkedIn post · 10,853 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 10.9K</h3>
-                  <span class="metric">127 reactions · 132 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-9911.jpg?v=20261127f" alt="LinkedIn post · 9,911 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 9.9K</h3>
-                  <span class="metric">108 reactions · 81 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27c-post-4507.jpg?v=20261127f" alt="LinkedIn post · 4,507 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 4.5K</h3>
-                  <span class="metric">208 reactions · 71 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-li-spike.png" alt="Elena V. · 1,635 → 2,691" loading="lazy">
-                <div class="meta">
-                  <h3>Elena V. · 1,635 → 2,691</h3>
-                  <span class="metric">LinkedIn engagements</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-new-account-7k.png" alt="Marcus L. · 9 → 7K views" loading="lazy">
-                <div class="meta">
-                  <h3>Marcus L. · 9 → 7K views</h3>
-                  <span class="metric">New account breakout</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-high-er.png" alt="Priya N. · 11.5% ER" loading="lazy">
-                <div class="meta">
-                  <h3>Priya N. · 11.5% ER</h3>
-                  <span class="metric">69.2K impressions</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-flatline-spike.png" alt="Theo B. · ~800 / day" loading="lazy">
-                <div class="meta">
-                  <h3>Theo B. · ~800 / day</h3>
-                  <span class="metric">Flatline → spike</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-just-try.png" alt="Clara S. · 1,261 → 1,490" loading="lazy">
-                <div class="meta">
-                  <h3>Clara S. · 1,261 → 1,490</h3>
-                  <span class="metric">100.4K · 11% ER</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-22h-200.png" alt="Owen L. · 100 → 200" loading="lazy">
-                <div class="meta">
-                  <h3>Owen L. · 100 → 200</h3>
-                  <span class="metric">22 hours</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-iris-breakout.png" alt="Iris W. · 1,261 → 1.9K" loading="lazy">
-                <div class="meta">
-                  <h3>Iris W. · 1,261 → 1.9K</h3>
-                  <span class="metric">Breakout window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-iris-followers.png" alt="Iris W. · 1.5K → 1.9K" loading="lazy">
-                <div class="meta">
-                  <h3>Iris W. · 1.5K → 1.9K</h3>
-                  <span class="metric">Follower climb</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-120-to-377.png" alt="Samir D. · 120 → 377" loading="lazy">
-                <div class="meta">
-                  <h3>Samir D. · 120 → 377</h3>
-                  <span class="metric">174.6K impressions</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-307-to-887.png" alt="Julian C. · 307 → 887" loading="lazy">
-                <div class="meta">
-                  <h3>Julian C. · 307 → 887</h3>
-                  <span class="metric">Follower climb</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-307-viral-9k.png" alt="Hannah F. · 9.7K views" loading="lazy">
-                <div class="meta">
-                  <h3>Hannah F. · 9.7K views</h3>
-                  <span class="metric">307 followers · viral</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-100-200-500.png" alt="Leo G. · 100 → 500" loading="lazy">
-                <div class="meta">
-                  <h3>Leo G. · 100 → 500</h3>
-                  <span class="metric">Milestone ladder</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-reply-ladder.png" alt="Chris E. · 110 → 390 replies" loading="lazy">
-                <div class="meta">
-                  <h3>Chris E. · 110 → 390 replies</h3>
-                  <span class="metric">Reply engine</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-ladder.png" alt="Noah R. · 173 → 1.2K views" loading="lazy">
-                <div class="meta">
-                  <h3>Noah R. · 173 → 1.2K views</h3>
-                  <span class="metric">Post ladder</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-newsletter-offer.png" alt="Maya T. · 1,140 subscribers" loading="lazy">
-                <div class="meta">
-                  <h3>Maya T. · 1,140 subscribers</h3>
-                  <span class="metric">Newsletter + offer</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-li-dead-01.png" alt="LinkedIn revival · Engagements" loading="lazy">
-                <div class="meta">
-                  <h3>LinkedIn revival · Engagements</h3>
-                  <span class="metric">1,635 → 2,691</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-li-dead-02.png" alt="LinkedIn revival · Reach" loading="lazy">
-                <div class="meta">
-                  <h3>LinkedIn revival · Reach</h3>
-                  <span class="metric">Dead → live</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-li-dead-03.png" alt="LinkedIn revival · Comments" loading="lazy">
-                <div class="meta">
-                  <h3>LinkedIn revival · Comments</h3>
-                  <span class="metric">Comments that travel</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-02.jpg" alt="3.3M impressions" loading="lazy">
-                <div class="meta">
-                  <h3>3.3M impressions</h3>
-                  <span class="metric">182.7K engagements</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-04.jpg" alt="906.2K impressions" loading="lazy">
-                <div class="meta">
-                  <h3>906.2K impressions</h3>
-                  <span class="metric">1.8K followers</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-03.jpg" alt="342.6K · 26 days" loading="lazy">
-                <div class="meta">
-                  <h3>342.6K · 26 days</h3>
-                  <span class="metric">+61% impressions</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-10.png" alt="345.1K · 10.5% ER" loading="lazy">
-                <div class="meta">
-                  <h3>345.1K · 10.5% ER</h3>
-                  <span class="metric">+791%</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-12.png" alt="~700 follows / day" loading="lazy">
-                <div class="meta">
-                  <h3>~700 follows / day</h3>
-                  <span class="metric">Hockey-stick spike</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-13.png" alt="226.3K · 11.3% ER" loading="lazy">
-                <div class="meta">
-                  <h3>226.3K · 11.3% ER</h3>
-                  <span class="metric">+588%</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-14.png" alt="268.8K · 11.1% ER" loading="lazy">
-                <div class="meta">
-                  <h3>268.8K · 11.1% ER</h3>
-                  <span class="metric">+717%</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-08.jpg" alt="69.2K · 11.5% ER" loading="lazy">
-                <div class="meta">
-                  <h3>69.2K · 11.5% ER</h3>
-                  <span class="metric">8K engagements</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-15.jpg" alt="100.4K · 27K views" loading="lazy">
-                <div class="meta">
-                  <h3>100.4K · 27K views</h3>
-                  <span class="metric">Just try</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-11.jpg" alt="9.3K views" loading="lazy">
-                <div class="meta">
-                  <h3>9.3K views</h3>
-                  <span class="metric">268 comments</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-09.png" alt="9 → 1,083 followers" loading="lazy">
-                <div class="meta">
-                  <h3>9 → 1,083 followers</h3>
-                  <span class="metric">Before / after</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-16.jpg" alt="120 → 377" loading="lazy">
-                <div class="meta">
-                  <h3>120 → 377</h3>
-                  <span class="metric">174.6K impressions</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-21.jpg" alt="466 · 217.4K" loading="lazy">
-                <div class="meta">
-                  <h3>466 · 217.4K</h3>
-                  <span class="metric">Track record</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-22.jpg" alt="0 → 770" loading="lazy">
-                <div class="meta">
-                  <h3>0 → 770</h3>
-                  <span class="metric">553.5K · 90 days</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-17.jpg" alt="300 · 165.2K" loading="lazy">
-                <div class="meta">
-                  <h3>300 · 165.2K</h3>
-                  <span class="metric">9.7K viral</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-07.jpg" alt="Hit 300" loading="lazy">
-                <div class="meta">
-                  <h3>Hit 300</h3>
-                  <span class="metric">150 replies</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-18.jpg" alt="Hit 200 · 140.7K" loading="lazy">
-                <div class="meta">
-                  <h3>Hit 200 · 140.7K</h3>
-                  <span class="metric">Trust the process</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-19.jpg" alt="Hit 200 today" loading="lazy">
-                <div class="meta">
-                  <h3>Hit 200 today</h3>
-                  <span class="metric">Writing + comments + DMs</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-20.jpg" alt="1,889 followers" loading="lazy">
-                <div class="meta">
-                  <h3>1,889 followers</h3>
-                  <span class="metric">Near-2K checkpoint</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-05.jpg" alt="1,872 → 1,900" loading="lazy">
-                <div class="meta">
-                  <h3>1,872 → 1,900</h3>
-                  <span class="metric">Keep writing</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-06.jpg" alt="208 replies · 7K" loading="lazy">
-                <div class="meta">
-                  <h3>208 replies · 7K</h3>
-                  <span class="metric">Personal brand hook</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-x-new-01.jpg" alt="Consistency · 1.6K" loading="lazy">
-                <div class="meta">
-                  <h3>Consistency · 1.6K</h3>
-                  <span class="metric">Six months minimum</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-01.png" alt="Growth receipt" loading="lazy">
-                <div class="meta">
-                  <h3>Growth receipt</h3>
-                  <span class="metric">X rebuild</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-02.png" alt="Analytics spike" loading="lazy">
-                <div class="meta">
-                  <h3>Analytics spike</h3>
-                  <span class="metric">Engagement window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-03.png" alt="Reach diagram" loading="lazy">
-                <div class="meta">
-                  <h3>Reach diagram</h3>
-                  <span class="metric">Out-of-network</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-04.png" alt="System week" loading="lazy">
-                <div class="meta">
-                  <h3>System week</h3>
-                  <span class="metric">Volume up</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-05.png" alt="1K+ checkpoint" loading="lazy">
-                <div class="meta">
-                  <h3>1K+ checkpoint</h3>
-                  <span class="metric">Milestones</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-06.png" alt="Compounding window" loading="lazy">
-                <div class="meta">
-                  <h3>Compounding window</h3>
-                  <span class="metric">Consistency</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-07.png" alt="Scale proof" loading="lazy">
-                <div class="meta">
-                  <h3>Scale proof</h3>
-                  <span class="metric">Reach + replies</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-08.png" alt="Breakout window" loading="lazy">
-                <div class="meta">
-                  <h3>Breakout window</h3>
-                  <span class="metric">Posts that travel</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-10.png" alt="Reply engine" loading="lazy">
-                <div class="meta">
-                  <h3>Reply engine</h3>
-                  <span class="metric">110 → 390</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-12.png" alt="Follower climb" loading="lazy">
-                <div class="meta">
-                  <h3>Follower climb</h3>
-                  <span class="metric">Flatline flipped</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-13.png" alt="Impression ladder" loading="lazy">
-                <div class="meta">
-                  <h3>Impression ladder</h3>
-                  <span class="metric">Windows stacking</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-15.png" alt="Engagement density" loading="lazy">
-                <div class="meta">
-                  <h3>Engagement density</h3>
-                  <span class="metric">Comments + bookmarks</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-16.png" alt="Early account lift" loading="lazy">
-                <div class="meta">
-                  <h3>Early account lift</h3>
-                  <span class="metric">Small base</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-17.png" alt="Distribution proof" loading="lazy">
-                <div class="meta">
-                  <h3>Distribution proof</h3>
-                  <span class="metric">Beyond followers</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-18.png" alt="Owned audience" loading="lazy">
-                <div class="meta">
-                  <h3>Owned audience</h3>
-                  <span class="metric">Social → list</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-19.png" alt="Profile visit spike" loading="lazy">
-                <div class="meta">
-                  <h3>Profile visit spike</h3>
-                  <span class="metric">Inbound</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-20.png" alt="Authority window" loading="lazy">
-                <div class="meta">
-                  <h3>Authority window</h3>
-                  <span class="metric">Reach + trust</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-21.png" alt="Offer traffic" loading="lazy">
-                <div class="meta">
-                  <h3>Offer traffic</h3>
-                  <span class="metric">Visits → sales</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/client-stories/story-22.png" alt="Growth collage" loading="lazy">
-                <div class="meta">
-                  <h3>Growth collage</h3>
-                  <span class="metric">Multi-window</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/analytics-01.jpg" alt="Analytics 01" loading="lazy">
-                <div class="meta">
-                  <h3>Analytics 01</h3>
-                  <span class="metric">Impressions</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/analytics-02.jpg" alt="Analytics 02" loading="lazy">
-                <div class="meta">
-                  <h3>Analytics 02</h3>
-                  <span class="metric">Engagement</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/analytics-03.jpg" alt="Analytics 03" loading="lazy">
-                <div class="meta">
-                  <h3>Analytics 03</h3>
-                  <span class="metric">Discovery</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/analytics-04.jpg" alt="Analytics 04" loading="lazy">
-                <div class="meta">
-                  <h3>Analytics 04</h3>
-                  <span class="metric">Profile + posts</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/analytics-05.jpg" alt="Analytics 05" loading="lazy">
-                <div class="meta">
-                  <h3>Analytics 05</h3>
-                  <span class="metric">Compounding</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/analytics-06.jpg" alt="Analytics 06" loading="lazy">
-                <div class="meta">
-                  <h3>Analytics 06</h3>
-                  <span class="metric">Breakout</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/analytics-07.jpg" alt="Analytics 07" loading="lazy">
-                <div class="meta">
-                  <h3>Analytics 07</h3>
-                  <span class="metric">Follower climb</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/analytics-08.jpg" alt="Analytics 08" loading="lazy">
-                <div class="meta">
-                  <h3>Analytics 08</h3>
-                  <span class="metric">Reply density</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/analytics-09.jpg" alt="Analytics 09" loading="lazy">
-                <div class="meta">
-                  <h3>Analytics 09</h3>
-                  <span class="metric">Authority</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-nov27-post-68k.jpg?v=20261127b" alt="LinkedIn post · 68,670 impressions" loading="lazy">
-                <div class="meta">
-                  <h3>Post · 68.7K</h3>
-                  <span class="metric">98% out-of-network</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-oct-posts-reach-a.jpg" alt="Post reach A" loading="lazy">
-                <div class="meta">
-                  <h3>Post reach A</h3>
-                  <span class="metric">Breakout stack</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-analytics/li-oct-posts-reach-b.jpg" alt="Post reach B" loading="lazy">
-                <div class="meta">
-                  <h3>Post reach B</h3>
-                  <span class="metric">Breakout stack</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-01.png" alt="X result · redacted 01" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 01</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-02.png" alt="X result · redacted 02" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 02</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-03.png" alt="X result · redacted 03" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 03</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-04.png" alt="X result · redacted 04" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 04</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-05.png" alt="X result · redacted 05" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 05</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-06.png" alt="X result · redacted 06" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 06</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-07.png" alt="X result · redacted 07" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 07</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-08.png" alt="X result · redacted 08" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 08</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-09.png" alt="X result · redacted 09" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 09</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-10.png" alt="X result · redacted 10" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 10</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-11.png" alt="X result · redacted 11" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 11</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-12.png" alt="X result · redacted 12" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 12</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-13.png" alt="X result · redacted 13" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 13</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-14.png" alt="X result · redacted 14" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 14</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-15.png" alt="X result · redacted 15" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 15</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-16.png" alt="X result · redacted 16" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 16</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-17.png" alt="X result · redacted 17" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 17</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-18.png" alt="X result · redacted 18" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 18</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-19.png" alt="X result · redacted 19" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 19</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-20.png" alt="X result · redacted 20" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 20</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-21.png" alt="X result · redacted 21" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 21</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-              <article class="story-card featured">
-                <img src="assets/images/proof-anon/x-results/anon-22.png" alt="X result · redacted 22" loading="lazy">
-                <div class="meta">
-                  <h3>X result · redacted 22</h3>
-                  <span class="metric">Identity blurred</span>
-                </div>
-              </article>
-            </div>
-            <div class="stories-nav">
-              <div class="arrows">
-                <button type="button" class="stories-btn" id="storiesPrev" aria-label="Previous">‹</button>
-                <button type="button" class="stories-btn" id="storiesNext" aria-label="Next">›</button>
-              </div>
-            </div>
-          </div>
-        </div>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <!-- GUARANTEE -->
-    <section id="guarantee">
-      <div class="wrap">
-        <div class="g-panel reveal">
-          <div class="g-mark" aria-hidden="true">
-            <img src="assets/images/brand/ghost-mark.webp" alt="" width="72" height="72">
-          </div>
-          <span class="eyebrow">Risk filter</span>
-          <h2 class="display">The Work Guarantee</h2>
-          <p class="deal">Two options. That’s it. Want the price? Send a DM.</p>
-
-          <div class="g-paths">
-            <div class="g-path yes"><strong>01</strong><span>Commit to the work.</span></div>
-            <div class="g-path no"><strong>02</strong><span>Walk away.</span></div>
-          </div>
-
-          <p class="g-alert">No money-back guarantee. No get-rich-quick ROI promise. I don’t work with people who need either.</p>
-
-          <div class="g-grid">
-            <article class="g-reason">
-              <div class="n">01</div>
-              <h3>It’s a filter</h3>
-              <p>No overnight virality. No guaranteed income. No “just post something.” If you want the brand treated like a business asset for 90 days, we can work.</p>
-            </article>
-            <article class="g-reason">
-              <div class="n">02</div>
-              <h3>Real expectations</h3>
-              <p>Month one is foundation. Month two is momentum. Month three is when the channel usually starts pulling weight. Ghostwriting compounds — it doesn’t genie you overnight.</p>
-            </article>
-            <article class="g-reason">
-              <div class="n">03</div>
-              <h3>I guarantee the work</h3>
-              <p>Voice setup. Consistent shipping. Strategy. Revisions. Clear communication. Growth follows the work. That’s the deal — not fairy tales.</p>
-            </article>
           </div>
         </div>
       </div>
@@ -6252,76 +4642,34 @@
     <section id="faq">
       <div class="wrap">
         <div class="section-head center">
-          <span class="eyebrow">Objections</span>
+          <span class="eyebrow">FAQ</span>
           <h2 class="display">Straight answers.</h2>
-          <p>Price, voice, timelines, guarantees — the questions founders ask before they DM.</p>
+          <p>The questions founders ask before they DM.</p>
         </div>
         <div class="faq-list">
           <details class="faq" open>
             <summary>How fast will I see results?</summary>
-            <div class="a">
-              Think in <strong>3 months</strong>, not 30 days. Month one is foundation — voice, positioning, content system, first batches shipping.
-              Month two is momentum. Month three is when the channel usually starts pulling its weight.
-              A personal brand doesn’t grow like a switch you flip. If someone promises overnight growth, they’re lying —
-              they’ll take your money and run. I don’t do that. I install the system and we compound.
-            </div>
+            <div class="a">Think in 90 days. Month 1 is foundation. Month 2 is momentum. Month 3 is when inbound usually starts showing up.</div>
           </details>
           <details class="faq">
-            <summary>Why a 3-month package if billing is month-to-month?</summary>
-            <div class="a">
-              No lock-in — you can cancel anytime. I’m just honest about how the work works.
-              The first month is mostly foundation. Pulling out before 90 days is usually right when the system would have started paying off.
-              So I sell it as a <strong>3-month package mindset</strong>: stay long enough for the loop to compound.
-            </div>
+            <summary>Will the content sound like me?</summary>
+            <div class="a">Yes. We start with a voice interview. You approve every post before it ships.</div>
           </details>
           <details class="faq">
-            <summary>Will the content actually sound like me?</summary>
-            <div class="a">
-              Every engagement starts with a deep voice setup: your stories, your phrases, your opinions, your no-go zones.
-              Clients regularly tell me even close friends couldn't tell which posts were theirs and which were mine.
-              That's the bar.
-            </div>
-          </details>
-          <details class="faq">
-            <summary>Do I have to approve every post before it ships?</summary>
-            <div class="a">
-              You get to. Every piece runs by you before it goes live. Revisions are unlimited.
-              Most clients move to a glance-and-ship routine after a few weeks once the voice is locked —
-              but the choice is always yours.
-            </div>
-          </details>
-          <details class="faq">
-            <summary>Ghostwriting or 1:1 LinkedIn coaching — what’s the difference?</summary>
-            <div class="a">
-              <strong>Done-for-you ghostwriting:</strong> I write in your voice. You approve. I publish. LinkedIn-first, X optional.
-              <strong>1:1 LinkedIn coaching:</strong> You stay the writer. Four parts — profile rebuild, content system, DM pipeline, weekly coaching call. I direct. You ship.
-              Same standard. Different involvement. DM <strong>GHOST</strong> or <strong>COACH</strong> and tell me which lane.
-            </div>
-          </details>
-          <details class="faq">
-            <summary>Can I do X and LinkedIn together?</summary>
-            <div class="a">
-              Yes — on ghostwriting you can choose LinkedIn, X, or both. We scope each platform properly so it’s not one diluted mix pasted twice.
-              1:1 LinkedIn coaching stays on LinkedIn first so the system sticks.
-            </div>
+            <summary>Ghostwriting or 1:1 coaching — what’s the difference?</summary>
+            <div class="a"><strong>Ghostwriting:</strong> I write. You approve. DM <strong>GHOST</strong>. <strong>Coaching:</strong> You write. I direct. 2 calls a month. DM <strong>COACH</strong>.</div>
           </details>
           <details class="faq">
             <summary>How does pricing work?</summary>
-            <div class="a">
-              The 90-Day Founder Inbound Program starts at €1,000 for month 1. You pay one month at a time, upfront. Coaching details are shared in DM. Want to start smaller? Book the €200 Power Session.
-            </div>
+            <div class="a">Ghostwriting starts at €1,000 for month 1. Coaching details in DM. Want to start smaller? Book the €200 Power Session.</div>
           </details>
           <details class="faq">
-            <summary>Is there a contract or lock-in?</summary>
-            <div class="a">
-              No long contracts. You pay one month at a time, upfront. After month 1, you can stop and you owe nothing more.
-            </div>
+            <summary>Is there a lock-in?</summary>
+            <div class="a">No. You pay one month at a time, upfront. After month 1, you can stop and you owe nothing more.</div>
           </details>
           <details class="faq">
-            <summary>Can you guarantee the account will grow — or income?</summary>
-            <div class="a">
-              No on specific income. No on guaranteed virality. What you get is a clear system: voice setup, weekly posts, strategy and a monthly review. If month 1 doesn't feel right, you stop.
-            </div>
+            <summary>Can you guarantee growth or income?</summary>
+            <div class="a">No on income. No on virality. You get the system: voice, posts, strategy, and a monthly review.</div>
           </details>
         </div>
       </div>

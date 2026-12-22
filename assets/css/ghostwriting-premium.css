@@ -111,12 +111,12 @@ main, .nav, footer { position: relative; z-index: 1; }
 }
 
 .hero {
-  padding: 96px 0 72px !important;
-  min-height: min(88vh, 900px);
+  padding: 36px 0 20px !important;
+  min-height: 0 !important;
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 .hero-grid {
@@ -125,7 +125,7 @@ main, .nav, footer { position: relative; z-index: 1; }
   width: 100%;
 }
 
-.hero h1 { font-size: clamp(46px, 7.2vw, 78px) !important; margin-bottom: 22px !important; }
+.hero h1 { font-size: clamp(40px, 5.2vw, 62px) !important; margin-bottom: 12px !important; }
 
 .hero-lead {
   line-height: 1.6 !important;
@@ -198,8 +198,8 @@ main, .nav, footer { position: relative; z-index: 1; }
   font-weight: 600;
 }
 
-section { padding: 96px 0 !important; }
-.section-head { margin-bottom: 48px !important; }
+section { padding: 48px 0 !important; }
+.section-head { margin-bottom: 24px !important; }
 .section-head h2 { font-size: clamp(34px, 5.2vw, 52px) !important; }
 .section-head p { line-height: 1.65 !important; }
 
@@ -428,7 +428,7 @@ details.faq[open] { border-color: rgba(94,234,212,0.28); }
 
 details.faq .a { line-height: 1.6 !important; }
 
-.final { padding: 80px 0 56px !important; }
+.final { padding: 40px 0 28px !important; }
 
 .final-panel {
   max-width: 880px !important;
@@ -456,7 +456,7 @@ footer a:hover { color: var(--text); }
   .hero {
     min-height: auto !important;
     text-align: center !important;
-    padding: 28px 0 24px !important;
+    padding: 18px 0 12px !important;
   }
   .hero-grid { grid-template-columns: 1fr !important; gap: 20px !important; }
   .hero-copy .eyebrow {
@@ -615,19 +615,19 @@ footer a:hover { color: var(--text); }
   }
   .final-split { flex-direction: column !important; }
   .package .price { font-size: 36px !important; }
-  section { padding: 52px 0 !important; }
+  section { padding: 32px 0 !important; }
   .final-panel { padding: 40px 20px 32px !important; }
   .dm-lanes { grid-template-columns: 1fr !important; }
 }
 
 @media (max-width: 560px) {
   .wrap { width: min(100% - 22px, var(--max)) !important; }
-  section { padding: 44px 0 !important; }
-  .final { padding: 36px 0 20px !important; }
+  section { padding: 28px 0 !important; }
+  .final { padding: 28px 0 16px !important; }
   .final-panel { padding: 32px 16px 26px !important; border-radius: 22px !important; }
   .final h2 { font-size: clamp(28px, 8vw, 40px) !important; }
   .final-script p { font-size: 13px !important; }
-  .hero { padding: 22px 0 18px !important; }
+  .hero { padding: 14px 0 8px !important; }
   footer { padding: 20px 0 calc(88px + env(safe-area-inset-bottom)) !important; }
 }
 
