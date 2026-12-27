@@ -8003,6 +8003,15 @@ body.koe-letter-page .koe-featured img {
     padding: 40px 24px 48px;
 }
 
+.home-product-grid--ladder .home-product-card--featured {
+    grid-column: auto;
+    display: flex;
+}
+
+.home-product-card--bundle {
+    border-color: rgba(43, 163, 230, 0.35);
+}
+
 .home-product-card {
     display: flex;
     flex-direction: column;
@@ -8040,6 +8049,24 @@ body.koe-letter-page .koe-featured img {
     object-fit: contain;
     padding: 24px;
     background: #050505;
+}
+
+.home-product-card .home-product-cover--bundle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px 12px;
+    min-height: 240px;
+    background: #050505;
+}
+
+.home-product-card .home-product-cover--bundle img {
+    width: 30%;
+    height: 200px;
+    padding: 0;
+    object-fit: contain;
+    background: transparent;
 }
 
 .home-product-card--featured .home-product-cover img {
@@ -8195,6 +8222,12 @@ body.koe-letter-page .koe-featured img {
     .home-product-grid {
         grid-template-columns: 1fr;
         padding: 28px 16px 36px;
+    }
+
+    .home-product-card .home-product-cover--bundle img {
+        width: 30% !important;
+        max-width: 30% !important;
+        height: 160px !important;
     }
 
     .home-ghostwriting-bridge-inner {
