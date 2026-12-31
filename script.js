@@ -126,7 +126,16 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 function getConvertKitRedirectUrl(email) {
-    const redirectUrl = (typeof window !== 'undefined' && window.CONVERTKIT_REDIRECT_URL) || null;
+    const giveawayUrl = (typeof window !== 'undefined' && window.GIVEAWAY_FORM_URL)
+        ? String(window.GIVEAWAY_FORM_URL).trim()
+        : '';
+    const isHomeGiveaway = typeof document !== 'undefined'
+        && document.body
+        && document.body.classList.contains('home-page')
+        && !document.body.classList.contains('letters-archive-page');
+    const redirectUrl = (isHomeGiveaway && giveawayUrl)
+        ? giveawayUrl
+        : ((typeof window !== 'undefined' && window.CONVERTKIT_REDIRECT_URL) || null);
     if (!redirectUrl) return null;
 
     try {

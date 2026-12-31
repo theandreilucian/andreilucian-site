@@ -7980,6 +7980,110 @@ body.koe-letter-page .koe-featured img {
     padding: 112px 40px 56px;
 }
 
+.home-hero--giveaway {
+    padding: 96px 40px 40px;
+}
+
+.home-hero--giveaway .home-hero-avatar {
+    width: 72px;
+    height: 72px;
+    max-width: 72px;
+    margin-bottom: 16px;
+}
+
+.home-hero--giveaway .home-hero-title {
+    font-size: clamp(32px, 5vw, 52px);
+    margin-bottom: 14px;
+}
+
+.home-hero--giveaway .home-hero-lead {
+    margin-bottom: 16px;
+}
+
+.home-giveaway-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 22px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 20px;
+    text-align: left;
+    max-width: 460px;
+}
+
+.home-giveaway-list li {
+    position: relative;
+    padding-left: 16px;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    font-family: 'Inter', sans-serif;
+}
+
+.home-giveaway-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.5em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent-blue);
+}
+
+.home-giveaway-note {
+    margin: 8px 0 0;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.85rem;
+    line-height: 1.4;
+    font-family: 'Inter', sans-serif;
+}
+
+.home-recommend {
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    background: #000;
+}
+
+.home-recommend-inner {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 22px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.home-recommend-kicker {
+    margin: 0;
+    color: var(--accent-blue);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.home-recommend-copy {
+    margin: 0;
+    flex: 1;
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+.home-recommend-link {
+    color: rgba(255, 255, 255, 0.78);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.home-recommend-link:hover {
+    color: var(--accent-blue);
+}
+
 .home-hero-inner--hub {
     grid-template-columns: 1fr;
     max-width: 720px;
@@ -8217,6 +8321,49 @@ body.koe-letter-page .koe-featured img {
 @media (max-width: 720px) {
     .home-hero--hub {
         padding: 96px 20px 40px;
+    }
+
+    .home-hero--giveaway {
+        padding: 84px 16px 28px;
+    }
+
+    .home-hero--giveaway .home-hero-avatar {
+        width: 56px !important;
+        height: 56px !important;
+        max-width: 56px !important;
+        margin-bottom: 12px;
+    }
+
+    .home-hero--giveaway .home-hero-eyebrow {
+        margin-bottom: 10px;
+    }
+
+    .home-hero--giveaway .home-hero-title {
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+
+    .home-hero--giveaway .home-hero-lead {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .home-giveaway-list {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        margin-bottom: 16px;
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .home-giveaway-list li {
+        font-size: 0.9rem;
+    }
+
+    .home-recommend-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 16px;
     }
 
     .home-product-grid {
